@@ -1,0 +1,13 @@
+.posado,.picada,.pez,.salpica{transition:transform .7s ease-in,opacity .25s}
+.picada,.salpica{opacity:0}
+.picada{transform-origin:255px 116px;transform:translate(-90px,-60px) rotate(40deg)}
+.pez{animation:nadar 3s ease-in-out infinite alternate}
+[data-paso="2"] .posado,[data-paso="3"] .posado{opacity:0}
+[data-paso="2"] .picada{opacity:1;transform:translate(-30px,-35px) rotate(55deg)}
+[data-paso="3"] .picada{opacity:1;transform:translate(8px,38px) rotate(62deg)}
+[data-paso="3"] .salpica{opacity:1;transition:opacity .2s .5s}
+[data-paso="3"] .pez{animation:none}
+[data-paso="4"] .pez{animation:none;transform:translate(-120px,-178px)}
+[data-paso="4"] .posado{animation:golpear .5s ease-in-out 3 .8s;transform-origin:120px 100px}
+@keyframes nadar{to{transform:translateX(24px)}}
+@keyframes golpear{50%{transform:rotate(14deg)}}

@@ -1,0 +1,15 @@
+.posado,.volando,.termica,.regla{transition:opacity .5s,transform 1s}
+.volando,.termica,.regla{opacity:0}
+.volando{transform:translate(20px,20px) scale(.6)}
+[data-paso]:not([data-paso="1"]) .posado{opacity:0}
+[data-paso="2"] .volando{opacity:1;transform:none}
+[data-paso="2"] .regla{opacity:1}
+[data-paso="3"] .volando{opacity:1;transform:translate(125px,70px) scale(.42)}
+[data-paso="3"] .termica{opacity:.8}
+[data-paso="3"] .termica path{stroke-dasharray:14 14;animation:subir 1.2s linear infinite}
+[data-paso="3"] .vuelo{animation:circulos 7s ease-in-out infinite alternate}
+[data-paso="4"] .volando{opacity:1;transform:translate(210px,20px) scale(.45)}
+[data-paso="4"] .vuelo{animation:planear 9s ease-in-out infinite alternate}
+@keyframes subir{to{stroke-dashoffset:28}}
+@keyframes circulos{0%{transform:translate(0,30px)}20%{transform:translate(50px,12px)}40%{transform:translate(-50px,-6px)}60%{transform:translate(50px,-28px)}80%{transform:translate(-50px,-48px)}100%{transform:translate(0,-70px)}}
+@keyframes planear{from{transform:translate(40px,0)}to{transform:translate(-200px,30px)}}

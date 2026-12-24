@@ -31,17 +31,20 @@ a{color:var(--cobalto)}
 .repisa a.puesto:hover svg{transform:rotate(-3deg)}
 .repisa svg{transition:transform .2s;transform-origin:50% 100%}
 .pendiente svg image{opacity:.28}
-@media(min-width:760px){.repisa{grid-template-columns:repeat(4,1fr);column-gap:0}.repisa .tabla{margin:0}}
+@media(min-width:760px){.repisa{grid-template-columns:repeat(auto-fit,minmax(170px,1fr));column-gap:0}.repisa .tabla{margin:0}}
 
 /* Ficha */
 .volver{display:inline-block;padding:.8rem 0;color:#fff;font-weight:700}
-.escena{background:var(--musgo);color:#fff;padding-bottom:2.5rem;border-bottom:12px solid var(--cobalto)}
+.escena{background:var(--fondo,var(--musgo));color:#fff;padding-bottom:2.5rem;border-bottom:12px solid var(--cobalto)}
 .escena .cientifico{font-style:italic;font-size:1.25rem;margin-top:.3rem}
 .escena>.ancho>svg{display:block;width:calc(100% + 2.5rem);margin:1rem -1.25rem;height:auto}
-.relato{min-height:10rem}
+.relato{list-style:none;margin:0;padding:0}
+.relato.en-uso{display:grid}
+.relato.en-uso li{grid-area:1/1;visibility:hidden}
+.relato.en-uso li.activo{visibility:visible}
 .relato h2{font-size:1.6rem;margin-bottom:.4rem}
 .mandos{display:flex;align-items:center;gap:1rem;margin-top:1rem}
-.escena .boton{background:#fff;color:var(--musgo)}
+.escena .boton{background:#fff;color:var(--fondo,var(--musgo))}
 .escena .atras{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
 @media(min-width:860px){
   .escena>.ancho{display:grid;grid-template-columns:1fr 1.35fr;column-gap:3rem;align-content:start}
@@ -58,6 +61,9 @@ a{color:var(--cobalto)}
 .tonos button[aria-pressed=true]{border-color:var(--cobalto);box-shadow:inset 0 0 0 1px var(--cobalto)}
 .muestra{display:block;width:100%;max-width:420px;height:auto;margin-top:.5rem}
 .franja{display:block;width:100%;max-width:560px;height:auto;margin-top:1.2rem}
+.pareja{display:flex;gap:1.5rem;margin-top:1.2rem}
+.pareja figure{margin:0;text-align:center;font-weight:700}
+.pareja img{width:min(38vw,170px);height:auto}
 .lista{padding-left:1.2rem;margin:.4rem 0 0;max-width:62ch}
 .lista li{margin-bottom:.6rem}
 .coleccion{margin-top:3.5rem;background:var(--laguna);padding:2.5rem 0 0}

@@ -1,8 +1,9 @@
 // Lista única de especies. La usan la portada y la repisa al final de cada ficha.
-// Para publicar una: crea su carpeta (copia "plantilla") y cambia lista a true.
+// arte: el dibujo que aparece en el tazón. Puede ser .svg o .png con fondo transparente.
 window.ESPECIES = [
-  { carpeta: "ranita",    nombre: "Ranita de Darwin", arte: "ranita.svg",    lista: true  },
-  { carpeta: "copihue",   nombre: "Copihue",          arte: "copihue.svg",   lista: false },
-  { carpeta: "pudu",      nombre: "Pudú",             arte: "pudu.svg",      lista: false },
-  { carpeta: "araucaria", nombre: "Araucaria",        arte: "araucaria.svg", lista: false },
+  { carpeta: "ranita",          nombre: "Ranita de Darwin",  arte: "base/arte/ranita.svg",               lista: true },
+  { carpeta: "pudu",            nombre: "Pudú",              arte: "pudu/sprites/pudu.svg",              lista: true },
+  { carpeta: "condor",          nombre: "Cóndor andino",     arte: "condor/sprites/condor-posado.svg",   lista: true },
+  { carpeta: "belloto",         nombre: "Belloto del norte", arte: "belloto/sprites/belloto.svg",        lista: true },
+  { carpeta: "martin-pescador", nombre: "Martín pescador",   arte: "martin-pescador/sprites/macho.svg",  lista: true },
 ];

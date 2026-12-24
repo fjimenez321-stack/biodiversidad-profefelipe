@@ -20,7 +20,15 @@
       <h1>NOMBRE COMÚN</h1>
       <p class="cientifico">Nombre científico</p>
     </div>
-    <!-- Aquí va el SVG de la animación. Mira ranita/ como ejemplo. -->
+    <!-- Aquí va el SVG de la animación, con id="escena" data-paso="1". Mira pudu/ como ejemplo. -->
+    <ol class="relato" id="pasos">
+      <li><h2>1. PRIMER PASO</h2><p>TEXTO</p></li>
+      <li><h2>2. SEGUNDO PASO</h2><p>TEXTO</p></li>
+    </ol>
+    <div class="mandos">
+      <button class="boton atras" id="atras" disabled>Atrás</button>
+      <button class="boton" id="siguiente">Siguiente</button>
+    </div>
   </div>
 </header>
 <main>
@@ -39,5 +47,6 @@
 </div></footer>
 <script src="../base/especies.js"></script>
 <script src="../base/repisa.js"></script>
+<script src="../base/pasos.js"></script>
 </body>
 </html>

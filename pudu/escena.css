@@ -1,0 +1,11 @@
+.pudu,.helecho,.perro{transition:transform 1.1s ease-in-out,opacity .5s}
+.perro,.regla{opacity:0}
+.perro{transform:translateX(-130px)}
+[data-paso="2"] .izq,[data-paso="3"] .izq{transform:translateX(-95px)}
+[data-paso="2"] .der,[data-paso="3"] .der{transform:translateX(130px)}
+[data-paso="3"] .der{opacity:0}
+[data-paso="3"] .regla{opacity:1;transition:opacity .4s .8s}
+[data-paso="4"] .perro{opacity:1;transform:none}
+[data-paso="4"] .izq{transform:translateX(40px)}
+[data-paso="4"] .der{transform:translateX(20px)}
+[data-paso="4"] .pudu{transform:translateX(45px)}

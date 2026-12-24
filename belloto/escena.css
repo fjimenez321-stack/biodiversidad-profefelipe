@@ -1,0 +1,8 @@
+.fruto,.brote,.arbol{transition:transform 1.4s ease-out,opacity .5s;transform-origin:220px 226px}
+.brote,.arbol{transform:scale(0)}
+.casa,.regla{opacity:0;transition:opacity .5s}
+[data-paso]:not([data-paso="1"]) .fruto{transform:scale(.4);opacity:0}
+[data-paso="2"] .brote{transform:none}
+[data-paso="3"] .arbol{transform:scale(.5)}
+[data-paso="4"] .arbol{transform:none}
+[data-paso="4"] .casa,[data-paso="4"] .regla{opacity:1;transition:opacity .5s 1s}
