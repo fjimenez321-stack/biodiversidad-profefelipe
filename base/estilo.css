@@ -1,0 +1,69 @@
+@font-face{font-family:Sansita;src:url(fuentes/sansita-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(fuentes/alegreya-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(fuentes/alegreya-sans-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{
+  --esmalte:#f4f8f8; --cobalto:#1d3c8b; --laguna:#b9dfdd; --musgo:#1f5a3d; --copihue:#b81f48; --tinta:#14263f;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--esmalte);color:var(--tinta);font:400 1.2rem/1.5 "Alegreya Sans",sans-serif}
+h1,h2,h3{font-family:Sansita,sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.7rem,11vw,5rem)}
+h2{font-size:clamp(1.8rem,6vw,2.6rem)}
+p{margin:0;max-width:62ch}
+a{color:var(--cobalto)}
+:focus-visible{outline:3px solid #f2b632;outline-offset:3px}
+.ancho{width:min(100% - 2.5rem,64rem);margin-inline:auto}
+.boton{display:inline-block;min-height:48px;padding:.6rem 1.4rem;border:0;border-radius:99px;background:var(--cobalto);color:#fff;font:700 1.15rem/1.5 "Alegreya Sans",sans-serif;text-decoration:none;cursor:pointer}
+.boton:disabled{opacity:.45;cursor:default}
+
+/* Portada */
+.portada{background:var(--laguna);padding:2.5rem 0 0}
+.portada p{margin-top:1rem;font-size:1.3rem}
+.repisa{list-style:none;margin:0;padding:1.5rem 0 0;display:grid;grid-template-columns:1fr 1fr;column-gap:1rem}
+.repisa li{text-align:center}
+.repisa .puesto{display:block;color:inherit;text-decoration:none}
+.repisa svg{display:block;width:100%;max-width:230px;margin:0 auto;overflow:visible}
+.repisa .tabla{display:block;height:14px;background:var(--cobalto);margin:0 -.5rem}
+.repisa .nombre{display:block;padding:.6rem 0 1.6rem;font-weight:700;line-height:1.25}
+.repisa small{display:block;font-weight:400;font-size:1rem}
+.repisa a.puesto .nombre{text-decoration:underline;text-underline-offset:4px}
+.repisa a.puesto:hover svg{transform:rotate(-3deg)}
+.repisa svg{transition:transform .2s;transform-origin:50% 100%}
+.pendiente svg image{opacity:.28}
+@media(min-width:760px){.repisa{grid-template-columns:repeat(4,1fr);column-gap:0}.repisa .tabla{margin:0}}
+
+/* Ficha */
+.volver{display:inline-block;padding:.8rem 0;color:#fff;font-weight:700}
+.escena{background:var(--musgo);color:#fff;padding-bottom:2.5rem;border-bottom:12px solid var(--cobalto)}
+.escena .cientifico{font-style:italic;font-size:1.25rem;margin-top:.3rem}
+.escena>.ancho>svg{display:block;width:calc(100% + 2.5rem);margin:1rem -1.25rem;height:auto}
+.relato{min-height:10rem}
+.relato h2{font-size:1.6rem;margin-bottom:.4rem}
+.mandos{display:flex;align-items:center;gap:1rem;margin-top:1rem}
+.escena .boton{background:#fff;color:var(--musgo)}
+.escena .atras{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+@media(min-width:860px){
+  .escena>.ancho{display:grid;grid-template-columns:1fr 1.35fr;column-gap:3rem;align-content:start}
+  .relato{margin-top:1.8rem}
+  .escena .volver{grid-column:1/-1;justify-self:start}
+  .escena>.ancho>svg{grid-column:2;grid-row:2/5;width:100%;margin:0}
+}
+.seccion{padding:3rem 0 0}
+.seccion h2{margin-bottom:.8rem}
+.seccion p+p{margin-top:.8rem}
+.tonos{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;border:0;padding:0}
+.tonos button{min-height:48px;padding:.4rem 1.1rem .4rem .5rem;display:flex;align-items:center;gap:.6rem;border:2px solid #9fb2c4;border-radius:99px;background:#fff;color:inherit;font:700 1.1rem "Alegreya Sans",sans-serif;cursor:pointer}
+.tonos button::before{content:"";width:30px;height:30px;border-radius:50%;background:var(--tono)}
+.tonos button[aria-pressed=true]{border-color:var(--cobalto);box-shadow:inset 0 0 0 1px var(--cobalto)}
+.muestra{display:block;width:100%;max-width:420px;height:auto;margin-top:.5rem}
+.franja{display:block;width:100%;max-width:560px;height:auto;margin-top:1.2rem}
+.lista{padding-left:1.2rem;margin:.4rem 0 0;max-width:62ch}
+.lista li{margin-bottom:.6rem}
+.coleccion{margin-top:3.5rem;background:var(--laguna);padding:2.5rem 0 0}
+.coleccion .repisa{padding-top:1rem}
+.pie{background:var(--cobalto);color:#fff;padding:2rem 0 2.5rem}
+.pie a{color:#fff}
+.pie p+p{margin-top:.6rem}
+.fuentes{font-size:1.05rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}

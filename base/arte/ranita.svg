@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="70 70 310 200"><g class="pata-atras"><path d="M118 214C84 232 74 250 92 256L150 258C160 256 156 248 146 246L122 242Z" fill="#3f7427"/></g>
+<path class="vientre" d="M150 236C196 254 246 246 262 214L286 158 210 160Z" fill="#1c2329"/>
+<g fill="#eef4f2"><ellipse cx="192" cy="238" rx="11" ry="4"/><ellipse cx="222" cy="236" rx="7" ry="5"/><ellipse cx="243" cy="224" rx="5" ry="7"/></g>
+
+<path class="cuerpo" d="M104 222C96 176 150 132 212 112C236 90 270 86 296 104L340 118C350 112 360 112 362 117C362 124 350 130 340 134C322 150 296 158 276 160C262 186 236 214 200 226C164 240 112 246 104 222Z" fill="#5f9e3a"/>
+<path d="M130 196C160 164 200 146 252 140" fill="none" stroke="#3f7427" stroke-width="5" stroke-linecap="round"/>
+<path d="M340 133C318 142 296 146 278 143" fill="none" stroke="#1c2329" stroke-width="3" stroke-linecap="round"/>
+<circle cx="284" cy="112" r="13" fill="#e2a92c"/><ellipse cx="286" cy="112" rx="9" ry="6" fill="#12181c"/><circle cx="290" cy="109" r="2.2" fill="#fff"/>
+<path d="M112 226C112 186 158 172 184 196C196 210 176 232 150 240L122 246C112 246 110 238 112 226Z" fill="#3f7427"/>
+<path d="M120 224C122 194 158 182 178 200C186 210 168 226 146 232Z" fill="#5f9e3a"/>
+<path d="M124 240L198 250C208 252 206 260 196 260L118 260C106 258 110 242 124 240Z" fill="#3f7427"/>
+<path d="M238 176C254 176 262 190 256 206L250 240 274 250C282 254 280 260 270 260L236 260C226 258 228 250 230 242L226 200C224 186 228 178 238 176Z" fill="#3f7427"/></svg>
