@@ -7,5 +7,7 @@ window.ESPECIES = [
   { carpeta: "belloto",         nombre: "Belloto del norte", arte: "belloto/sprites/belloto.svg",        lista: true },
   { carpeta: "quillay",         nombre: "Quillay",           arte: "quillay/sprites/quillay.svg",        lista: true },
   { carpeta: "peumo",           nombre: "Peumo",             arte: "peumo/sprites/peumo.svg",            lista: true },
+  { carpeta: "patagua",         nombre: "Patagua",           arte: "patagua/sprites/patagua.svg",        lista: true },
+  { carpeta: "chequen",         nombre: "Chequén",           arte: "chequen/sprites/chequen.svg",        lista: true },
   { carpeta: "martin-pescador", nombre: "Martín pescador",   arte: "martin-pescador/sprites/macho.svg",  lista: true },
 ];

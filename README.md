@@ -7,10 +7,11 @@ Es HTML, CSS y JavaScript sin instalación ni compilación.
 ## Estructura
 
 - `index.html`: portada, la repisa de tazones
-- `ranita/`, `pudu/`, `condor/`, `belloto/`, `quillay/`, `peumo/`, `martin-pescador/`: una carpeta por especie
+- `ranita/`, `pudu/`, `condor/`, `belloto/`, `quillay/`, `peumo/`, `patagua/`, `chequen/`, `martin-pescador/`: una carpeta por especie
   - `index.html`: textos y escena
   - `escena.css`: qué se mueve en cada paso
   - `sprites/`: dibujos sueltos (la ranita todavía tiene el suyo dentro de `index.html`)
+  - `fotos/`: fotos reales (quillay, patagua y chequén)
 - `plantilla/`: ficha vacía para copiar
 - `base/`: lista de especies, estilo, tipografías y motor de pasos
 
@@ -42,5 +43,7 @@ No cambies el nombre de una carpeta cuyo QR ya esté impreso: el enlace dejaría
 No los subas aquí. El repositorio es público y cualquiera podría descargarlos.
 
 ## Derechos
+
+Las fotos de `quillay/fotos/`, `patagua/fotos/` y `chequen/fotos/` son de Juan Eduardo Siebold Carvallo (Viernes por el Bosque Nativo) y se usan con autorización. No se pueden reutilizar sin permiso del autor.
 
 Las tipografías Sansita y Alegreya Sans usan la licencia SIL Open Font (ver `base/fuentes/`). Los textos y dibujos no tienen licencia de reutilización por ahora.

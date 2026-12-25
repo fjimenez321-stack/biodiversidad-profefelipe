@@ -33,11 +33,23 @@ a{color:var(--cobalto)}
 .pendiente svg image{opacity:.28}
 @media(min-width:760px){.repisa{grid-template-columns:repeat(auto-fit,minmax(170px,1fr));column-gap:0}.repisa .tabla{margin:0}}
 
+/* Fotos */
+.fotos-paso{position:relative;aspect-ratio:3/2;overflow:hidden;background:#000}
+.fotos-paso img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s}
+.fotos-paso[data-paso="1"] img:nth-child(1),.fotos-paso[data-paso="2"] img:nth-child(2),.fotos-paso[data-paso="3"] img:nth-child(3),.fotos-paso[data-paso="4"] img:nth-child(4),.fotos-paso[data-paso="5"] img:nth-child(5),.fotos-paso[data-paso="6"] img:nth-child(6),.fotos-paso[data-paso="7"] img:nth-child(7),.fotos-paso[data-paso="8"] img:nth-child(8){opacity:1;animation:acercar 9s ease-out both}
+@keyframes acercar{to{transform:scale(1.07)}}
+.credito{font-size:1.05rem;margin-top:.8rem}
+.fotos{list-style:none;margin:0 -1.25rem;padding:.3rem 1.25rem .8rem;display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:1.25rem}
+.fotos li{flex:0 0 min(70vw,270px);scroll-snap-align:start}
+.fotos figure{margin:0}
+.fotos img{display:block;width:100%;height:auto;border-radius:6px}
+.fotos figcaption{padding-top:.5rem;line-height:1.35}
+
 /* Ficha */
 .volver{display:inline-block;padding:.8rem 0;color:#fff;font-weight:700}
 .escena{background:var(--fondo,var(--musgo));color:#fff;padding-bottom:2.5rem;border-bottom:12px solid var(--cobalto)}
 .escena .cientifico{font-style:italic;font-size:1.25rem;margin-top:.3rem}
-.escena>.ancho>svg{display:block;width:calc(100% + 2.5rem);margin:1rem -1.25rem;height:auto}
+.escena>.ancho>svg,.fotos-paso{display:block;width:calc(100% + 2.5rem);margin:1rem -1.25rem;height:auto}
 .relato{list-style:none;margin:0;padding:0}
 .relato.en-uso{display:grid}
 .relato.en-uso li{grid-area:1/1;visibility:hidden}
@@ -50,7 +62,7 @@ a{color:var(--cobalto)}
   .escena>.ancho{display:grid;grid-template-columns:1fr 1.35fr;column-gap:3rem;align-content:start}
   .relato{margin-top:1.8rem}
   .escena .volver{grid-column:1/-1;justify-self:start}
-  .escena>.ancho>svg{grid-column:2;grid-row:2/5;width:100%;margin:0}
+  .escena>.ancho>svg,.fotos-paso{grid-column:2;grid-row:2/5;width:100%;margin:0}
 }
 .seccion{padding:3rem 0 0}
 .seccion h2{margin-bottom:.8rem}
