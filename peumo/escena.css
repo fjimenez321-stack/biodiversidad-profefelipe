@@ -1,0 +1,12 @@
+.haz,.enves,.frutos,.arbol,.sol{transition:transform 1s ease-in-out,opacity .5s;transform-origin:220px 120px}
+.frutos,.arbol,.sol{opacity:0}
+.frutos{transform:scale(.4)}
+.arbol{transform:scale(.3);transform-origin:220px 228px}
+.sol{transform:translateY(60px)}
+.seco{opacity:0;transition:opacity 2s .4s}
+.suelo-seco{opacity:0;transition:opacity 2s .4s}
+[data-paso]:not([data-paso="1"]) .haz,[data-paso]:not([data-paso="1"]) .enves{opacity:0;transform:scale(.6)}
+[data-paso="2"] .frutos{opacity:1;transform:none}
+[data-paso="3"] .arbol,[data-paso="4"] .arbol{opacity:1;transform:none}
+[data-paso="4"] .seco,[data-paso="4"] .suelo-seco{opacity:1}
+[data-paso="4"] .sol{opacity:1;transform:none}

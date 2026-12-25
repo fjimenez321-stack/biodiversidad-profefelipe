@@ -1,0 +1,14 @@
+.flor,.fruto,.arbol{transition:transform 1s ease-out,opacity .5s;transform-origin:220px 120px}
+.fruto{opacity:0;transform:scale(.3)}
+.arbol{opacity:0;transform:scale(.2);transform-origin:220px 228px}
+.semilla,.casa,.regla{opacity:0;transition:opacity .5s}
+.abeja{animation:zumbar 2.4s ease-in-out infinite alternate;transition:opacity .4s}
+[data-paso]:not([data-paso="1"]) .flor{opacity:0;transform:scale(.5)}
+[data-paso]:not([data-paso="1"]) .abeja{opacity:0}
+[data-paso="2"] .fruto{opacity:1;transform:none}
+[data-paso="3"] .fruto{opacity:1;transform:translate(-120px,0) scale(.7)}
+[data-paso="3"] .semilla{opacity:1;animation:volar 3.4s ease-in-out var(--d) infinite alternate}
+[data-paso="4"] .arbol{opacity:1;transform:none}
+[data-paso="4"] .casa,[data-paso="4"] .regla{opacity:1;transition:opacity .5s .9s}
+@keyframes zumbar{0%{transform:translate(0,0)}50%{transform:translate(-14px,16px)}100%{transform:translate(8px,30px)}}
+@keyframes volar{from{transform:translate(-12px,10px) rotate(-14deg)}to{transform:translate(34px,-14px) rotate(16deg)}}

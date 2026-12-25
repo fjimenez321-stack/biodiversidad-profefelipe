@@ -7,7 +7,7 @@ Es HTML, CSS y JavaScript sin instalación ni compilación.
 ## Estructura
 
 - `index.html`: portada, la repisa de tazones
-- `ranita/`, `pudu/`, `condor/`, `belloto/`, `martin-pescador/`: una carpeta por especie
+- `ranita/`, `pudu/`, `condor/`, `belloto/`, `quillay/`, `peumo/`, `martin-pescador/`: una carpeta por especie
   - `index.html`: textos y escena
   - `escena.css`: qué se mueve en cada paso
   - `sprites/`: dibujos sueltos (la ranita todavía tiene el suyo dentro de `index.html`)
@@ -25,6 +25,8 @@ Es HTML, CSS y JavaScript sin instalación ni compilación.
 | Pudú | `pudu`, `helecho`, `perro` |
 | Cóndor | `condor-posado`, `condor-volando` (visto desde arriba, cabeza arriba) |
 | Belloto | `fruto`, `brote`, `belloto` |
+| Quillay | `flor`, `fruto`, `semilla`, `abeja`, `quillay` |
+| Peumo | `hoja-haz`, `hoja-enves`, `frutos`, `peumo`, `peumo-seco` (misma silueta que `peumo`) |
 | Martín pescador | `macho`, `hembra`, `picada` (horizontal, el código lo inclina), `pez` (mira a la izquierda) |
 
 ## Agregar una especie

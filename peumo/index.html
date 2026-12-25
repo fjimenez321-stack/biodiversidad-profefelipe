@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Peumo: hojas de dos colores y frutos rojos</title>
+<meta name="description" content="Conoce al peumo, el árbol de la quebrada, y mira qué le pasa cuando falta la lluvia.">
+<meta property="og:title" content="Peumo: hojas de dos colores y frutos rojos">
+<meta property="og:description" content="Conoce al peumo, el árbol de la quebrada, y mira qué le pasa cuando falta la lluvia.">
+<link rel="icon" href="../base/arte/ranita.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../base/estilo.css">
+<link rel="stylesheet" href="escena.css">
+</head>
+<body>
+<header class="escena" style="--fondo:#702331">
+  <div class="ancho">
+    <a class="volver" href="../">Ver todas las especies</a>
+    <div>
+      <h1>Peumo</h1>
+      <p class="cientifico">Cryptocarya alba</p>
+    </div>
+    <svg id="escena" data-paso="1" viewBox="0 0 440 250" role="img" aria-label="Las hojas, los frutos y el árbol del peumo">
+<rect width="440" height="250" fill="#d3e8dc"/><path d="M0 130Q110 60 210 140T440 100V250H0Z" fill="#9cc5a0"/><path d="M0 190Q120 160 240 204T440 180V250H0Z" fill="#6fa072"/><path d="M0 228Q160 214 300 228T440 224V250H0Z" fill="#5a4a34"/>
+<g class="suelo-seco"><rect width="440" height="250" fill="#f1dcae"/><path d="M0 130Q110 60 210 140T440 100V250H0Z" fill="#d9b981"/><path d="M0 190Q120 160 240 204T440 180V250H0Z" fill="#bd935a"/><path d="M0 228Q160 214 300 228T440 224V250H0Z" fill="#7d5c39"/></g>
+<g class="sol"><circle cx="366" cy="54" r="30" fill="#e9a11f"/></g><g class="arbol"><image href="sprites/peumo.svg" x="126" y="6" width="188" height="224"/><g class="seco"><image href="sprites/peumo-seco.svg" x="126" y="6" width="188" height="224"/></g></g><g class="frutos"><image href="sprites/frutos.svg" x="110" y="20" width="222" height="200"/></g><g class="haz"><image href="sprites/hoja-haz.svg" x="84" y="24" width="210" height="115"/></g><g class="enves"><image href="sprites/hoja-enves.svg" x="160" y="122" width="210" height="115"/></g>
+</svg>
+    <ol class="relato" id="pasos">
+      <li><h2>1. Una hoja, dos caras</h2><p>Por arriba es verde brillante y por abajo, pálida. Si la rozas, suelta un aroma intenso.</p></li>
+      <li><h2>2. Frutos rojos</h2><p>Miden entre 1 y 2 centímetros y también son fragantes. Adentro llevan una semilla grande y pesada.</p></li>
+      <li><h2>3. Verde todo el año</h2><p>Llega a 20 metros y su follaje es muy denso. Prefiere quebradas y laderas con sombra y humedad.</p></li>
+      <li><h2>4. Cuando no llueve</h2><p>Con años de sequía el follaje se vuelve café. Se llama pardeamiento, y algunos árboles mueren.</p></li>
+    </ol>
+    <div class="mandos">
+      <button class="boton atras" id="atras" disabled>Atrás</button>
+      <button class="boton" id="siguiente">Siguiente</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="seccion ancho">
+    <h2>Un fruto con truco</h2>
+    <p>El fruto es comestible, pero crudo es amargo y deja la boca áspera. Por eso se acostumbra cocerlo. No comas frutos silvestres sin un adulto que los sepa reconocer.</p>
+  </section>
+  <section class="seccion ancho">
+    <h2>Solo crece en Chile</h2>
+    <p>Va desde Coquimbo hasta Los Ríos, en ambas cordilleras y en el valle central. En la Región de Valparaíso está en el Parque Nacional La Campana y en la Reserva Lago Peñuelas.</p><svg class="franja" viewBox="0 0 560 120" role="img" aria-label="Franja de Chile de norte a sur. El peumo vive entre Coquimbo y Los Ríos."><rect x="10" y="40" width="540" height="26" rx="13" fill="#c9d8de"/><rect x="185" y="34" width="143" height="38" rx="8" fill="#1f5a3d"/><g fill="#14263f" font-family="Alegreya Sans,sans-serif" font-size="21"><text x="10" y="100" text-anchor="start">Arica</text><text x="234" y="22" text-anchor="middle">Santiago</text><text x="550" y="100" text-anchor="end">Cabo de Hornos</text><text x="231" y="100" text-anchor="end" font-weight="700">Coquimbo</text><text x="284" y="100" text-anchor="start" font-weight="700">Los Ríos</text></g><path d="M234 28v12" stroke="#14263f" stroke-width="2"/></svg>
+  </section>
+  <section class="seccion ancho">
+    <h2>¿Aguanta la sequía?</h2>
+    <p>Su categoría es Preocupación Menor, pero la ciencia sigue investigando cómo resiste.</p><ul class="lista"><li>Un estudio de la Universidad Católica lo puso <strong>entre los más afectados</strong> por la megasequía.</li><li>Otro, hecho en La Campana, encontró que el peumo y el litre <strong>resistieron mejor</strong> que otras especies.</li></ul><p>Los dos resultados pueden ser ciertos: no es lo mismo una quebrada húmeda que una ladera seca.</p>
+  </section>
+  <section class="seccion ancho">
+    <h2>Qué puedes hacer</h2>
+    <p>Nunca hagas fuego en el cerro. En las quebradas, camina por el sendero: ahí crecen los peumos nuevos.</p>
+  </section>
+  <section class="seccion ancho fuentes">
+    <h2>Fuentes</h2>
+    <ul class="lista">
+      <li><a href="https://www.curriculumnacional.cl/estudiante/621/articles-254312_recurso_pdf.pdf">Peumo, Currículum Nacional</a></li>
+      <li><a href="https://www.curriculumnacional.cl/estudiante/621/articles-254424_recurso_pdf.pdf">Peumo, plantas silvestres comestibles, Currículum Nacional</a></li>
+      <li><a href="https://www.reforestemos.org/content/uploads/peumo.pdf">Peumo, Reforestemos</a></li>
+      <li><a href="https://www.nunoa.cl/app/uploads/2026/05/Peumo.pdf">Peumo, Municipalidad de Ñuñoa</a></li>
+      <li><a href="https://www.uc.cl/noticias/quillay-peumo-y-litre-especies-mas-afectadas-por-el-cambio-climatico/">Quillay, peumo y litre: especies más afectadas por el cambio climático, Universidad Católica</a></li>
+      <li><a href="https://www.elmostrador.cl/cultura/ciencia-cultura/2026/06/11/la-batalla-invisible-del-bosque-esclerofilo-capturar-carbono-sin-perder-agua/">Estudio en La Campana, El Mostrador</a></li>
+    </ul>
+  </section>
+  <section class="coleccion"><div class="ancho">
+    <h2>Las otras especies</h2>
+    <ul class="repisa" data-raiz="../" data-actual="peumo"></ul>
+  </div></section>
+</main>
+<footer class="pie"><div class="ancho">
+  <p>Hecho por Felipe Jiménez, profesor de Biología y Ciencias.</p>
+  <p><a href="https://tetazas.vercel.app">Ver los tazones en Té-tazas</a></p>
+</div></footer>
+<script src="../base/especies.js"></script>
+<script src="../base/repisa.js"></script>
+<script src="../base/pasos.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quillay: el árbol que hace espuma</title>
+<meta name="description" content="De una flor en estrella a semillas con alas: así se reparte el quillay por los cerros.">
+<meta property="og:title" content="Quillay: el árbol que hace espuma">
+<meta property="og:description" content="De una flor en estrella a semillas con alas: así se reparte el quillay por los cerros.">
+<link rel="icon" href="../base/arte/ranita.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../base/estilo.css">
+<link rel="stylesheet" href="escena.css">
+</head>
+<body>
+<header class="escena" style="--fondo:#5c4a1a">
+  <div class="ancho">
+    <a class="volver" href="../">Ver todas las especies</a>
+    <div>
+      <h1>Quillay</h1>
+      <p class="cientifico">Quillaja saponaria</p>
+    </div>
+    <svg id="escena" data-paso="1" viewBox="0 0 440 250" role="img" aria-label="La flor, el fruto y las semillas del quillay">
+<rect width="440" height="250" fill="#f3e3a6"/><path d="M0 150Q100 80 210 140T440 110V250H0Z" fill="#d9c878"/><path d="M0 200Q120 170 250 206T440 190V250H0Z" fill="#a89a4c"/><path d="M0 228Q160 214 300 228T440 224V250H0Z" fill="#7d6a35"/>
+<g class="casa"><path d="M330 228v-28h48v28Z" fill="#f4f8f8"/><path d="M323 202L354 180 385 202Z" fill="#b81f48"/><path d="M348 228v-15h12v15Z" fill="#6b4a35"/></g><g class="arbol"><image href="sprites/quillay.svg" x="116" y="-2" width="190" height="232"/></g><g class="regla"><path d="M92 8L92 228" stroke="#14263f" stroke-width="5"/><g stroke="#14263f" stroke-width="5"><path d="M83 8h18M83 228h18"/></g><text x="52" y="124" text-anchor="middle" fill="#14263f" font-size="24" font-weight="700" font-family="Alegreya Sans,sans-serif">20 m</text></g><g class="flor"><image href="sprites/flor.svg" x="130" y="30" width="180" height="180"/></g><g class="fruto"><image href="sprites/fruto.svg" x="130" y="30" width="180" height="180"/></g><g transform="translate(190 70)"><g class="semilla" style="--d:-0.0s"><image href="sprites/semilla.svg" width="54" height="22"/></g></g><g transform="translate(250 110)"><g class="semilla" style="--d:-0.7s"><image href="sprites/semilla.svg" width="54" height="22"/></g></g><g transform="translate(300 60)"><g class="semilla" style="--d:-1.4s"><image href="sprites/semilla.svg" width="54" height="22"/></g></g><g transform="translate(330 140)"><g class="semilla" style="--d:-2.0999999999999996s"><image href="sprites/semilla.svg" width="54" height="22"/></g></g><g transform="translate(220 160)"><g class="semilla" style="--d:-2.8s"><image href="sprites/semilla.svg" width="54" height="22"/></g></g><g class="abeja"><image href="sprites/abeja.svg" x="286" y="34" width="74" height="55"/></g>
+</svg>
+    <ol class="relato" id="pasos">
+      <li><h2>1. Una flor en estrella</h2><p>Tiene cinco pétalos blanquecinos, mucho aroma y néctar. A las abejas les encanta.</p></li>
+      <li><h2>2. El fruto también es estrella</h2><p>La flor se transforma en una cápsula de cinco puntas, dura y café.</p></li>
+      <li><h2>3. Semillas con alas</h2><p>Cuando la estrella se abre, el viento se lleva las semillas cerro abajo o cerro arriba.</p></li>
+      <li><h2>4. Hasta 20 metros</h2><p>Crece en laderas asoleadas, con copa ancha. Sus hojas claras contrastan con el tronco oscuro.</p></li>
+    </ol>
+    <div class="mandos">
+      <button class="boton atras" id="atras" disabled>Atrás</button>
+      <button class="boton" id="siguiente">Siguiente</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="seccion ancho">
+    <h2>Su corteza hace espuma</h2>
+    <p>Tiene saponinas, sustancias que forman espuma con el agua. El pueblo mapuche la ha usado para lavar ropa y pelo. Hoy sus saponinas también se usan en cosméticos, bebidas y vacunas.</p>
+  </section>
+  <section class="seccion ancho">
+    <h2>Solo crece en Chile</h2>
+    <p>Va desde Coquimbo hasta La Araucanía, desde la costa hasta los 1.600 metros de altitud. Es uno de los árboles típicos del bosque esclerófilo, el de hojas duras que aguantan el verano seco.</p><svg class="franja" viewBox="0 0 560 120" role="img" aria-label="Franja de Chile de norte a sur. El quillay vive entre Coquimbo y La Araucanía."><rect x="10" y="40" width="540" height="26" rx="13" fill="#c9d8de"/><rect x="185" y="34" width="124" height="38" rx="8" fill="#1f5a3d"/><g fill="#14263f" font-family="Alegreya Sans,sans-serif" font-size="21"><text x="10" y="100" text-anchor="start">Arica</text><text x="234" y="22" text-anchor="middle">Santiago</text><text x="550" y="100" text-anchor="end">Cabo de Hornos</text><text x="231" y="100" text-anchor="end" font-weight="700">Coquimbo</text><text x="265" y="100" text-anchor="start" font-weight="700">La Araucanía</text></g><path d="M234 28v12" stroke="#14263f" stroke-width="2"/></svg>
+  </section>
+  <section class="seccion ancho">
+    <h2>Es abundante, pero está bajo presión</h2>
+    <p>Su categoría es Preocupación Menor. Aun así, tiene dos problemas:</p><ul class="lista"><li><strong>La sequía.</strong> Un estudio de la Universidad Católica lo puso entre los árboles que más follaje han perdido.</li><li><strong>La demanda por su corteza.</strong> Un quillay puede tardar 25 años en dar corteza útil, y sacarla mal lo mata.</li></ul>
+  </section>
+  <section class="seccion ancho">
+    <h2>Qué puedes hacer</h2>
+    <p>No le saques corteza a un árbol vivo. Si tienes espacio y sol, planta uno: gasta poca agua cuando ya está crecido y alimenta a las abejas.</p>
+  </section>
+  <section class="seccion ancho fuentes">
+    <h2>Fuentes</h2>
+    <ul class="lista">
+      <li><a href="https://www.curriculumnacional.cl/estudiante/621/articles-254340_recurso_pdf.pdf">Quillay, Currículum Nacional</a></li>
+      <li><a href="https://fundacionlepe.cl/web/wp-content/uploads/2024/06/Quillay_propiedad.pdf">Quillay, Fundación Lepe</a></li>
+      <li><a href="https://www.nunoa.cl/app/uploads/2026/05/Quillay.pdf">Quillay, Municipalidad de Ñuñoa</a></li>
+      <li><a href="https://www.uc.cl/noticias/quillay-peumo-y-litre-especies-mas-afectadas-por-el-cambio-climatico/">Quillay, peumo y litre: especies más afectadas por el cambio climático, Universidad Católica</a></li>
+      <li><a href="https://es.mongabay.com/2026/01/chile-demanda-vacunas-arbol-jabon-dispara-amenazas/">La demanda de vacunas y el quillay, Mongabay</a></li>
+    </ul>
+  </section>
+  <section class="coleccion"><div class="ancho">
+    <h2>Las otras especies</h2>
+    <ul class="repisa" data-raiz="../" data-actual="quillay"></ul>
+  </div></section>
+</main>
+<footer class="pie"><div class="ancho">
+  <p>Hecho por Felipe Jiménez, profesor de Biología y Ciencias.</p>
+  <p><a href="https://tetazas.vercel.app">Ver los tazones en Té-tazas</a></p>
+</div></footer>
+<script src="../base/especies.js"></script>
+<script src="../base/repisa.js"></script>
+<script src="../base/pasos.js"></script>
+</body>
+</html>
