@@ -2,7 +2,7 @@
    Fuentes: fichas de CONAF y Pases Parques (su sitio oficial de entradas), revisadas el 26-12-2026.
    Lo que no aparece ahí no se inventa: se deja fuera y la ficha manda a preguntar.
    estado: entrada | gratis | registro | permiso | cerrado | consultar
-   precio: valor en pesos de UN adulto chileno o residente, por día, tarifa 2026. */
+   precio: valor en pesos de UN adulto chileno o residente, por día, tarifa 2026 salvo que diga anio. */
 (function () {
   var P = 'https://www.pasesparques.cl/es/', C = 'https://www.conaf.cl/parque_nacionales/parque-nacional-';
   window.VISITA_FECHA = '26 de diciembre de 2026';
@@ -67,7 +67,7 @@
     'laguna-del-laja': { estado: 'entrada', precio: 3400, horario: ['1 de octubre al 16 de junio: todos los días, 8:30 a 18:00.', '17 de junio al 30 de septiembre: todos los días, 8:30 a 17:30.'], ultimo: '18:00, y 14:00 en invierno',
       llegar: ['Desde Los Ángeles: 94 km por la ruta Q-45. Los primeros 82, hasta Abanico, son pavimentados; el resto es ripio.'], bus: 'El transporte rural llega solo hasta Abanico, a unos 12 km del parque.', auto: 'Pases Parques recomienda vehículo propio. En invierno lleva cadenas para la nieve.',
       pases: P + 'los-angeles-250/parque-nacional-laguna-del-laja-3426', conaf: 'https://www.conaf.cl/parques/parque-nacional-laguna-del-laja' },
-    'nonguen': { estado: 'entrada', precio: 3400, horario: ['Martes a domingo, 9:30 a 16:30.'], ultimo: '15:00',
+    'nonguen': { estado: 'entrada', precio: 3500, anio: 2027, horario: ['Martes a domingo, 9:30 a 16:30.'], ultimo: '15:00',
       llegar: ['Avenida Valle Nonguén, a 12 km de la Plaza de Armas de Concepción.'],
       ojo: ['Cierra el 1 de enero.', 'No hay señal de teléfono ni electricidad: descarga la entrada antes de salir.'],
       pases: P + 'concepcion-252/parque-nacional-nonguen-3432', conaf: C + 'nonguen/' },

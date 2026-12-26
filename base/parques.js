@@ -48,7 +48,7 @@
     const pesos = (n) => `$${num(n).replace(/^(\d)(\d{3})$/, "$1.$2")}`;
     fila("Horario", v.horario);
     fila("Último ingreso", v.ultimo && v.ultimo[0].toUpperCase() + v.ultimo.slice(1) + ".");
-    fila("Costo", v.precio ? `${pesos(v.precio)} por adulto chileno${v.extranjero ? ` y ${pesos(v.extranjero)} por adulto extranjero` : ""}, tarifa 2026. En 2027 se reajusta.` : v.estado === "gratis" ? "Sin costo." : v.estado === "entrada" ? "Se paga entrada. Mira el valor vigente en la página de compra." : null);
+    fila("Costo", v.precio ? `${pesos(v.precio)} por adulto chileno${v.extranjero ? ` y ${pesos(v.extranjero)} por adulto extranjero` : ""}, tarifa ${v.anio || 2026}.${v.anio ? "" : " En 2027 se reajusta."}` : v.estado === "gratis" ? "Sin costo." : v.estado === "entrada" ? "Se paga entrada. Mira el valor vigente en la página de compra." : null);
     fila("Cómo se visita", v.pasos);
     fila("Cómo llegar", v.llegar);
     fila("En locomoción pública", v.bus);
