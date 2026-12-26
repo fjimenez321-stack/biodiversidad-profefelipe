@@ -138,7 +138,7 @@
   if (fuentes) {
     const otros = [["Todos los registros en iNaturalist Chile", `https://inaturalist.mma.gob.cl/observations?place_id=7182&taxon_name=${sp}`],
       ["Artículo en Wikipedia", `https://es.wikipedia.org/w/index.php?search=${sp}`]];
-    if (planta) otros.push(["Fotos de flora chilena del Jardín Botánico Nacional, Viña del Mar", "https://www.flickr.com/photos/fjbn/albums/"]);
+    if (planta) otros.push(["Fotos de flora chilena del Jardín Botánico Nacional, Viña del Mar", "https://www.flickr.com/photos/fjbn/albums/"], ["Dónde conseguir plantas nativas", "../comunidad/"]);
     fuentes.append(nodo("h3", { textContent: "Para seguir estudiando" }), nodo("ul", { className: "lista" }, ...otros.map(([t, h]) => nodo("li", {}, nodo("a", { href: h, textContent: t })))));
   }
 

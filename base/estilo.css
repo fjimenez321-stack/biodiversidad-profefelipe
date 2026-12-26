@@ -201,3 +201,16 @@ a{color:var(--cobalto)}
 .reparto li{display:grid;grid-template-columns:1fr auto;gap:.2rem 1rem}
 .reparto b{grid-column:1/-1;grid-row:2;height:18px;width:max(2px,var(--p));background:var(--musgo);border-radius:0 4px 4px 0}
 .en-parques{margin-top:1.2rem}
+
+/* Viveros y comunidades */
+.fichero{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:1.6rem 2.4rem}
+.fichero li{border-top:3px solid var(--musgo);padding-top:.8rem}
+.fichero h3{font-size:1.35rem}
+.fichero p{margin-top:.3rem}
+.fichero .enlaces{display:flex;flex-wrap:wrap;gap:0 1.4rem}
+.fichero .enlaces a{padding:.5rem 0;font-weight:700}
+.gratis{background:#e2cd7f;margin-top:2.5rem;padding:2.5rem 0}
+.gratis h2{margin-bottom:.6rem}
+.gratis ol{margin:.8rem 0 1.4rem;padding-left:1.4rem;max-width:62ch}
+.gratis li{margin-bottom:.4rem}
+[hidden]{display:none!important}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Viveros y comunidades</title>
+<meta name="description" content="Dónde conseguir plantas nativas, cómo pedir árboles gratis y qué grupos de vecinos cuidan los cerros, quebradas y humedales.">
+<meta property="og:title" content="Viveros y comunidades">
+<meta property="og:description" content="Dónde conseguir plantas nativas, cómo pedir árboles gratis y qué grupos de vecinos cuidan los cerros, quebradas y humedales.">
+<meta property="og:image" content="https://fjimenez321-stack.github.io/biodiversidad-profefelipe/base/arte/portada.jpg">
+<link rel="icon" href="../base/arte/logo.svg" type="image/svg+xml">
+<link rel="preload" href="../base/fuentes/sansita-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../base/estilo.css">
+</head>
+<body>
+<header class="titular"><div class="ancho">
+  <a class="volver" href="../">Volver al recorrido</a>
+  <h1>Viveros y comunidades</h1>
+  <p>Después de mirar viene cuidar. Aquí hay lugares donde conseguir plantas nativas y grupos de vecinos que protegen cerros, quebradas y humedales.</p>
+  <form id="filtros" role="search">
+    <label class="buscar">Buscar<input type="search" name="q" placeholder="Quilpué, palma, humedal" autocomplete="off"></label>
+    <label>Zona<select name="zona"><option value="">Todas</option><option value="valparaiso">Región de Valparaíso</option><option value="metropolitana">Región Metropolitana</option><option value="sur">Del Maule al sur</option><option value="chile">Todo Chile</option></select></label>
+  </form>
+</div></header>
+<main>
+  <div class="ancho"><p class="cuenta" id="cuenta" role="status"></p></div>
+  <section class="ancho" style="padding-top:1rem">
+    <h2>Grupos que cuidan un lugar</h2>
+    <ul class="fichero" id="grupos"></ul>
+  </section>
+  <section class="seccion ancho">
+    <h2>Viveros con plantas nativas</h2>
+    <p>Escribe antes de ir y pregunta de dónde vienen las semillas. Una planta de tu misma zona se adapta mejor. No recibimos nada por incluirlos.</p>
+    <ul class="fichero" id="viveros"></ul>
+    <p class="nota" style="margin-top:1.4rem">Más viveros: <a href="https://viverosdechile.cl/especies/nativos/">socios de Viveros de Chile que producen nativas</a>.</p>
+  </section>
+  <section class="gratis"><div class="ancho">
+    <h2>Pide árboles a CONAF</h2>
+    <p>Los viveros de CONAF donan plantas a personas y organizaciones que presenten una idea de arborización.</p>
+    <ol>
+      <li>Llena el formulario de la región donde vas a plantar.</li>
+      <li>Un profesional te responde por correo en un plazo de hasta 30 días hábiles.</li>
+      <li>Si aprueban la idea, retiras las plantas en el vivero de esa región. Depende de lo que tengan disponible.</li>
+    </ol>
+    <p><a class="boton" href="https://www.conaf.cl/manejo-de-ecosistemas/programa-de-arborizacion/entrega-de-plantas/">Ver los formularios por región</a></p>
+  </div></section>
+  <section class="seccion ancho">
+    <h2>Redes y directorios</h2>
+    <ul class="fichero" id="redes"></ul>
+  </section>
+  <section class="seccion ancho">
+    <h2>Para ir con un curso</h2>
+    <p>El Jardín Botánico Nacional, en Viña del Mar, tiene visitas guiadas, rutas y talleres desde párvulos hasta cuarto medio. No cobra un valor extra sobre la entrada.</p>
+    <p><a href="https://jbn.cl/educacion-ambiental/">Programa de educación ambiental</a></p>
+  </section>
+  <section class="pausa"><div class="ancho">
+    <h2>Antes de plantar</h2>
+    <p>Planta con las lluvias, de mayo a julio en la zona central. Compra o pide tus plantas, y no las saques del cerro. En una quebrada o un parque, habla primero con quienes ya lo cuidan.</p>
+    <h2>Para pensar</h2>
+    <p>¿Quién cuida el lugar verde más cercano a tu casa?</p>
+    <details><summary>Leer una respuesta posible</summary><p>Si no lo sabes, pregunta en la junta de vecinos. Quizás ya hay un grupo. Quizás falta alguien que lo empiece.</p></details>
+  </div></section>
+  <section class="seccion ancho fuentes" style="padding-bottom:3rem">
+    <h2>Fuentes</h2>
+    <p>Cada ficha enlaza a la página de la organización o a la nota donde aparece, con el año del dato. Los grupos cambian: confirma antes de ir. Que un grupo esté aquí no significa que apoyemos todas sus posturas.</p>
+    <ul class="lista" style="margin-top:.8rem">
+      <li><a href="https://laderasur.com/articulo/conservando-la-biodiversidad-de-chile-una-guia-de-viveros-de-plantas-nativas-en-la-region-metropolitana/">Guía de viveros de plantas nativas en la Región Metropolitana, Ladera Sur</a></li>
+      <li><a href="https://laderasur.com/articulo/el-jardin-que-vuelve-a-latir-asi-rebroto-el-botanico-de-vina-del-mar/">Cómo rebrotó el Jardín Botánico, y cuándo plantar, Ladera Sur</a></li>
+      <li><a href="https://www.proyectotayu.org/">Proyecto Tayú, Fundación Terram</a></li>
+    </ul>
+  </section>
+</main>
+<footer class="pie"><div class="ancho">
+  <ul>
+    <li><a href="../">Recorrido</a></li>
+    <li><a href="../especies/">Wiki de especies</a></li>
+    <li><a href="../mapa/">Mapa</a></li>
+    <li><a href="../ecosistemas/">Ecosistemas</a></li>
+    <li><a href="../parques/">Parques nacionales</a></li>
+    <li><a href="../comunidad/">Viveros y comunidades</a></li>
+    <li><a href="../materiales/">Material de estudio</a></li>
+    <li><a href="https://github.com/fjimenez321-stack/biodiversidad-profefelipe">Código del sitio</a></li>
+  </ul>
+  <p>Un proyecto sin fines de lucro de Felipe Jiménez, profesor de Biología y Ciencias.</p>
+</div></footer>
+<script src="../base/comunidad-datos.js"></script>
+<script src="../base/comunidad.js"></script>
+</body>
+</html>
