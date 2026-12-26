@@ -7,7 +7,7 @@
 <meta name="description" content="Sigue al martín pescador en su zambullida, paso a paso.">
 <meta property="og:title" content="Martín pescador: una flecha al agua">
 <meta property="og:description" content="Sigue al martín pescador en su zambullida, paso a paso.">
-<link rel="icon" href="../base/arte/ranita.svg" type="image/svg+xml">
+<link rel="icon" href="../base/arte/logo.svg" type="image/svg+xml">
 <link rel="preload" href="../base/fuentes/sansita-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../base/estilo.css">
 <link rel="stylesheet" href="escena.css">
@@ -37,13 +37,17 @@
   </div>
 </header>
 <main>
+  <section class="seccion ancho datos">
+    <h2>En breve</h2>
+    <dl data-datos="martin-pescador"></dl>
+  </section>
   <section class="seccion ancho">
     <h2>Ella lleva la banda azul</h2>
     <p>El macho tiene el pecho y el vientre rojizos. La hembra tiene el pecho azul, y una línea blanca lo separa del vientre.</p><div class="pareja"><figure><img src="sprites/macho.svg" alt="Macho con pecho rojizo" width="180" height="240"><figcaption>Macho</figcaption></figure><figure><img src="sprites/hembra.svg" alt="Hembra con banda azul en el pecho" width="180" height="240"><figcaption>Hembra</figcaption></figure></div>
   </section>
   <section class="seccion ancho">
     <h2>Vive junto al agua del sur</h2>
-    <p>En Chile va desde Concepción hasta la isla Navarino. Busca ríos y lagos con bosque nativo, y también canales y costas. Hace su nido en túneles que excava en los barrancos.</p><svg class="franja" viewBox="0 0 560 120" role="img" aria-label="Franja de Chile de norte a sur. El martín pescador vive entre Concepción y la isla Navarino."><rect x="10" y="40" width="540" height="26" rx="13" fill="#c9d8de"/><rect x="281" y="34" width="255" height="38" rx="8" fill="#1f5a3d"/><g fill="#14263f" font-family="Alegreya Sans,sans-serif" font-size="21"><text x="10" y="100" text-anchor="start">Arica</text><text x="234" y="22" text-anchor="middle">Santiago</text><text x="550" y="100" text-anchor="end">Cabo de Hornos</text><text x="281" y="100" text-anchor="middle" font-weight="700">Concepción</text><text x="536" y="22" text-anchor="end" font-weight="700">Isla Navarino</text></g><path d="M234 28v12M281 72v10M536 28v8" stroke="#14263f" stroke-width="2"/></svg>
+    <p>En Chile va desde Concepción hasta la isla Navarino. Busca ríos y lagos con bosque nativo, y también canales y costas. Hace su nido en túneles que excava en los barrancos.</p><div class="mapa" data-especie="martin-pescador"></div>
   </section>
   <section class="seccion ancho">
     <h2>Necesita ríos con bosque</h2>
@@ -52,6 +56,11 @@
   <section class="seccion ancho">
     <h2>Qué puedes hacer</h2>
     <p>No dejes basura ni hilo de pescar en la orilla. Si ves hoyos en un barranco junto al río, míralos de lejos: puede ser un nido.</p>
+  </section>
+  <section class="seccion ancho commons" data-categoria="Megaceryle torquata" hidden>
+    <h2>Más fotos</h2>
+    <ul class="fotos" tabindex="0" aria-label="Fotos de Wikimedia Commons, desliza hacia el lado"></ul>
+    <p class="credito">Fotos de Wikimedia Commons. Cada una indica su autor y su licencia.</p>
   </section>
   <section class="pausa"><div class="ancho">
     <h2>Para observar</h2>
@@ -76,6 +85,9 @@
 <footer class="pie"><div class="ancho">
   <ul>
     <li><a href="../">Recorrido</a></li>
+    <li><a href="../especies/">Wiki de especies</a></li>
+    <li><a href="../mapa/">Mapa</a></li>
+    <li><a href="../ecosistemas/">Ecosistemas</a></li>
     <li><a href="../materiales/">Material de estudio</a></li>
     <li><a href="https://github.com/fjimenez321-stack/biodiversidad-profefelipe">Código del sitio</a></li>
   </ul>
@@ -83,6 +95,9 @@
 </div></footer>
 <script src="../base/especies.js"></script>
 <script src="../base/recorrido.js"></script>
+<script src="../base/regiones.js"></script>
+<script src="../base/mapa.js"></script>
+<script src="../base/fuentes-abiertas.js"></script>
 <script src="../base/pasos.js"></script>
 </body>
 </html>

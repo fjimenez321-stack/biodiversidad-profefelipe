@@ -7,7 +7,7 @@
 <meta name="description" content="Mira cómo el cóndor sube con el aire caliente y casi no aletea.">
 <meta property="og:title" content="Cóndor andino: tres metros de alas">
 <meta property="og:description" content="Mira cómo el cóndor sube con el aire caliente y casi no aletea.">
-<link rel="icon" href="../base/arte/ranita.svg" type="image/svg+xml">
+<link rel="icon" href="../base/arte/logo.svg" type="image/svg+xml">
 <link rel="preload" href="../base/fuentes/sansita-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../base/estilo.css">
 <link rel="stylesheet" href="escena.css">
@@ -38,13 +38,17 @@
   </div>
 </header>
 <main>
+  <section class="seccion ancho datos">
+    <h2>En breve</h2>
+    <dl data-datos="condor"></dl>
+  </section>
   <section class="seccion ancho">
     <h2>El que limpia la cordillera</h2>
     <p>Come principalmente carroña. Al hacerlo, retira restos que podrían contaminar el suelo y el agua.</p>
   </section>
   <section class="seccion ancho">
     <h2>Vive a lo largo de todo Chile</h2>
-    <p>Acompaña a los Andes desde Venezuela hasta el Cabo de Hornos. En el extremo sur también se ve sobre fiordos y estepa.</p><svg class="franja" viewBox="0 0 560 120" role="img" aria-label="Franja de Chile de norte a sur. El cóndor vive en todo el país."><rect x="10" y="40" width="540" height="26" rx="13" fill="#1f5a3d"/><g fill="#14263f" font-family="Alegreya Sans,sans-serif" font-size="21"><text x="10" y="100" text-anchor="start">Arica</text><text x="234" y="22" text-anchor="middle">Santiago</text><text x="550" y="100" text-anchor="end">Cabo de Hornos</text></g><path d="M234 28v12" stroke="#14263f" stroke-width="2"/></svg>
+    <p>Acompaña a los Andes desde Venezuela hasta el Cabo de Hornos. En el extremo sur también se ve sobre fiordos y estepa.</p><div class="mapa" data-especie="condor"></div>
   </section>
   <section class="seccion ancho">
     <h2>Está casi amenazado</h2>
@@ -53,6 +57,11 @@
   <section class="seccion ancho">
     <h2>Qué puedes hacer</h2>
     <p>No uses ni aceptes cebos envenenados. Si ves un cóndor herido, no lo tomes: avisa al SAG.</p>
+  </section>
+  <section class="seccion ancho commons" data-categoria="Vultur gryphus" hidden>
+    <h2>Más fotos</h2>
+    <ul class="fotos" tabindex="0" aria-label="Fotos de Wikimedia Commons, desliza hacia el lado"></ul>
+    <p class="credito">Fotos de Wikimedia Commons. Cada una indica su autor y su licencia.</p>
   </section>
   <section class="pausa"><div class="ancho">
     <h2>Para observar</h2>
@@ -78,6 +87,9 @@
 <footer class="pie"><div class="ancho">
   <ul>
     <li><a href="../">Recorrido</a></li>
+    <li><a href="../especies/">Wiki de especies</a></li>
+    <li><a href="../mapa/">Mapa</a></li>
+    <li><a href="../ecosistemas/">Ecosistemas</a></li>
     <li><a href="../materiales/">Material de estudio</a></li>
     <li><a href="https://github.com/fjimenez321-stack/biodiversidad-profefelipe">Código del sitio</a></li>
   </ul>
@@ -85,6 +97,9 @@
 </div></footer>
 <script src="../base/especies.js"></script>
 <script src="../base/recorrido.js"></script>
+<script src="../base/regiones.js"></script>
+<script src="../base/mapa.js"></script>
+<script src="../base/fuentes-abiertas.js"></script>
 <script src="../base/pasos.js"></script>
 </body>
 </html>

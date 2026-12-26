@@ -1,18 +1,29 @@
-// Lista única de especies y ecosistemas. La usan la portada y el final de cada ficha.
-// arte: dibujo de la especie, .svg o .png con fondo transparente.
+// La base de datos del sitio: ecosistemas y especies.
+// La usan la portada, la wiki, el mapa y el final de cada ficha.
+// arte: dibujo .svg o .png con fondo transparente. estado: categoría de conservación en Chile.
+// regiones: códigos oficiales, de norte a sur. endemica: solo vive en Chile.
 window.ECOSISTEMAS = [
   { id: "cordillera", nombre: "Cordillera", texto: "Roca, viento y mucho cielo. Aquí se aprende a esperar." },
   { id: "esclerofilo", nombre: "Bosque esclerófilo", texto: "Hojas duras para veranos largos y secos. En las quebradas, donde queda agua, el bosque cambia." },
+  { id: "matorral", nombre: "Matorral y espinal", texto: "Sol de frente, pasto seco y madrigueras. Parece vacío hasta que te sientas a mirar." },
   { id: "sur", nombre: "Bosques y ríos del sur", texto: "Musgo, sombra y agua que corre. Casi todo aquí se esconde." },
 ];
 window.ESPECIES = [
-  { carpeta: "condor",          nombre: "Cóndor andino",     eco: "cordillera",  arte: "condor/sprites/condor-volando.svg" },
-  { carpeta: "quillay",         nombre: "Quillay",           eco: "esclerofilo", arte: "quillay/sprites/quillay.svg" },
-  { carpeta: "peumo",           nombre: "Peumo",             eco: "esclerofilo", arte: "peumo/sprites/peumo.svg" },
-  { carpeta: "belloto",         nombre: "Belloto del norte", eco: "esclerofilo", arte: "belloto/sprites/belloto.svg" },
-  { carpeta: "patagua",         nombre: "Patagua",           eco: "esclerofilo", arte: "patagua/sprites/patagua.svg" },
-  { carpeta: "chequen",         nombre: "Chequén",           eco: "esclerofilo", arte: "chequen/sprites/chequen.svg" },
-  { carpeta: "pudu",            nombre: "Pudú",              eco: "sur",         arte: "pudu/sprites/pudu.svg" },
-  { carpeta: "ranita",          nombre: "Ranita de Darwin",  eco: "sur",         arte: "base/arte/ranita.svg" },
-  { carpeta: "martin-pescador", nombre: "Martín pescador",   eco: "sur",         arte: "martin-pescador/sprites/macho.svg" },
+  { carpeta: "condor", nombre: "Cóndor andino", cientifico: "Vultur gryphus", familia: "Cathartidae", grupo: "Aves", eco: "cordillera", arte: "condor/sprites/condor-volando.svg", estado: "Casi Amenazado", regiones: ["15", "01", "02", "03", "04", "05", "13", "06", "07", "16", "08", "09", "14", "10", "11", "12"], resumen: "Tres metros de alas para subir con el aire caliente casi sin aletear.", endemica: false },
+  { carpeta: "araucaria", nombre: "Araucaria", cientifico: "Araucaria araucana", familia: "Araucariaceae", grupo: "Árboles", eco: "cordillera", arte: "araucaria/sprites/araucaria.svg", estado: "Vulnerable", regiones: ["08", "09", "14"], resumen: "Un paraguas de cordillera que puede vivir hasta mil años.", endemica: false },
+  { carpeta: "quillay", nombre: "Quillay", cientifico: "Quillaja saponaria", familia: "Quillajaceae", grupo: "Árboles", eco: "esclerofilo", arte: "quillay/sprites/quillay.svg", estado: "Preocupación Menor", regiones: ["04", "05", "13", "06", "07", "16", "08", "09"], resumen: "Flor y fruto en estrella, y una corteza que hace espuma.", endemica: true },
+  { carpeta: "peumo", nombre: "Peumo", cientifico: "Cryptocarya alba", familia: "Lauraceae", grupo: "Árboles", eco: "esclerofilo", arte: "peumo/sprites/peumo.svg", estado: "Preocupación Menor", regiones: ["04", "05", "13", "06", "07", "16", "08", "09", "14"], resumen: "Hojas de dos colores y frutos rojos en la sombra de la quebrada.", endemica: true },
+  { carpeta: "belloto", nombre: "Belloto del norte", cientifico: "Beilschmiedia miersii", familia: "Lauraceae", grupo: "Árboles", eco: "esclerofilo", arte: "belloto/sprites/belloto.svg", estado: "Vulnerable", regiones: ["05", "13", "06"], resumen: "Un gigante de quebrada que vive casi todo en Valparaíso.", endemica: true },
+  { carpeta: "litre", nombre: "Litre", cientifico: "Lithraea caustica", familia: "Anacardiaceae", grupo: "Árboles", eco: "esclerofilo", arte: "litre/sprites/litre.svg", estado: "Sin problemas conocidos", regiones: ["04", "05", "13", "06", "07", "16", "08"], resumen: "Nervios amarillos y mala fama: se mira y no se toca.", endemica: true },
+  { carpeta: "boldo", nombre: "Boldo", cientifico: "Peumus boldus", familia: "Monimiaceae", grupo: "Árboles", eco: "esclerofilo", arte: "boldo/sprites/boldo.svg", estado: "Sin problemas conocidos", regiones: ["04", "05", "13", "06", "07", "16", "08", "09", "14", "10"], resumen: "Hojas ásperas y aromáticas; hay árboles macho y árboles hembra.", endemica: true },
+  { carpeta: "patagua", nombre: "Patagua", cientifico: "Crinodendron patagua", familia: "Elaeocarpaceae", grupo: "Árboles", eco: "esclerofilo", arte: "patagua/sprites/patagua.svg", estado: "Vulnerable (propuesta)", regiones: ["05", "13", "06", "07", "16", "08"], resumen: "Campanas blancas que cuelgan sobre los esteros.", endemica: true },
+  { carpeta: "chequen", nombre: "Chequén", cientifico: "Luma chequen", familia: "Myrtaceae", grupo: "Arbustos y trepadoras", eco: "esclerofilo", arte: "chequen/sprites/chequen.svg", estado: "Sin confirmar", regiones: ["04", "05", "13", "06", "07", "16", "08", "09", "14", "10"], resumen: "El arrayán blanco de los esteros, todo estambres.", endemica: true },
+  { carpeta: "espino", nombre: "Espino", cientifico: "Vachellia caven", familia: "Fabaceae", grupo: "Árboles", eco: "matorral", arte: "espino/sprites/espino.svg", estado: "Sin problemas conocidos", regiones: ["03", "04", "05", "13", "06", "07", "16", "08"], resumen: "Espinas, pompones amarillos y mucha paciencia con el sol.", endemica: false },
+  { carpeta: "loica", nombre: "Loica", cientifico: "Leistes loyca", familia: "Icteridae", grupo: "Aves", eco: "matorral", arte: "loica/sprites/loica.svg", estado: "Preocupación Menor", regiones: ["03", "04", "05", "13", "06", "07", "16", "08", "09", "14", "10", "11", "12"], resumen: "El pecho rojo que canta sobre el alambrado.", endemica: false },
+  { carpeta: "degu", nombre: "Degú", cientifico: "Octodon degus", familia: "Octodontidae", grupo: "Mamíferos", eco: "matorral", arte: "degu/sprites/degu.svg", estado: "Sin confirmar", regiones: ["03", "04", "05", "13", "06"], resumen: "Un roedor de día que excava en equipo.", endemica: true },
+  { carpeta: "pudu", nombre: "Pudú", cientifico: "Pudu puda", familia: "Cervidae", grupo: "Mamíferos", eco: "sur", arte: "pudu/sprites/pudu.svg", estado: "Vulnerable", regiones: ["07", "16", "08", "09", "14", "10", "11"], resumen: "Un ciervo que llega a tu rodilla y sabe esconderse.", endemica: false },
+  { carpeta: "ranita", nombre: "Ranita de Darwin", cientifico: "Rhinoderma darwinii", familia: "Rhinodermatidae", grupo: "Anfibios", eco: "sur", arte: "base/arte/ranita.svg", estado: "En Peligro", regiones: ["08", "09", "14", "10", "11"], resumen: "El papá cría a los renacuajos dentro de su garganta.", endemica: false },
+  { carpeta: "monito", nombre: "Monito del monte", cientifico: "Dromiciops gliroides", familia: "Microbiotheriidae", grupo: "Mamíferos", eco: "sur", arte: "monito/sprites/monito.svg", estado: "Casi Amenazado", regiones: ["07", "16", "08", "09", "14", "10"], resumen: "Marsupial, nocturno y jardinero del quintral.", endemica: false },
+  { carpeta: "martin-pescador", nombre: "Martín pescador", cientifico: "Megaceryle torquata", familia: "Alcedinidae", grupo: "Aves", eco: "sur", arte: "martin-pescador/sprites/macho.svg", estado: "Preocupación Menor", regiones: ["08", "09", "14", "10", "11", "12"], resumen: "Una flecha azul que cae sobre el río.", endemica: false },
+  { carpeta: "copihue", nombre: "Copihue", cientifico: "Lapageria rosea", familia: "Philesiaceae", grupo: "Arbustos y trepadoras", eco: "sur", arte: "copihue/sprites/copihue.svg", estado: "Sin confirmar", regiones: ["05", "13", "06", "07", "16", "08", "09", "14", "10"], resumen: "La flor nacional, que trepa por otros árboles.", endemica: true },
 ];

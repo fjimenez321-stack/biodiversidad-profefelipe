@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mapa de especies de Chile</title>
+<meta name="description" content="Elige una región y mira qué especies del sitio viven ahí.">
+<meta property="og:title" content="Mapa de especies de Chile">
+<meta property="og:description" content="Elige una región y mira qué especies del sitio viven ahí.">
+<meta property="og:image" content="https://fjimenez321-stack.github.io/biodiversidad-profefelipe/base/arte/portada.jpg">
+<link rel="icon" href="../base/arte/logo.svg" type="image/svg+xml">
+<link rel="preload" href="../base/fuentes/sansita-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../base/estilo.css">
+</head>
+<body>
+<header class="titular"><div class="ancho">
+  <a class="volver" href="../">Volver al recorrido</a>
+  <h1>¿Quién vive en tu región?</h1>
+  <label class="solo">Región<select id="region"></select></label>
+</div></header>
+<main class="ancho atlas">
+  <div id="atlas"></div>
+  <div>
+    <h2 id="nombreRegion"></h2>
+    <p class="cuenta" id="cuentaRegion" role="status"></p>
+    <ul class="indice" id="indiceRegion"></ul>
+    <p class="nota">Esta lista solo incluye las especies que ya tienen ficha en este sitio. En cada región viven muchas más: puedes ver los registros en <a href="https://inaturalist.mma.gob.cl/">iNaturalist Chile</a>.</p>
+    <p class="nota">Mapa referencial de la Biblioteca del Congreso Nacional, sin islas oceánicas ni Territorio Chileno Antártico. No compromete al Estado de Chile en materia de límites y fronteras.</p>
+  </div>
+</main>
+<footer class="pie"><div class="ancho">
+  <ul>
+    <li><a href="../">Recorrido</a></li>
+    <li><a href="../especies/">Wiki de especies</a></li>
+    <li><a href="../mapa/">Mapa</a></li>
+    <li><a href="../ecosistemas/">Ecosistemas</a></li>
+    <li><a href="../materiales/">Material de estudio</a></li>
+    <li><a href="https://github.com/fjimenez321-stack/biodiversidad-profefelipe">Código del sitio</a></li>
+  </ul>
+  <p>Un proyecto sin fines de lucro de Felipe Jiménez, profesor de Biología y Ciencias.</p>
+</div></footer>
+<script src="../base/especies.js"></script>
+<script src="../base/regiones.js"></script>
+<script src="../base/wiki.js"></script>
+</body>
+</html>

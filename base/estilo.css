@@ -25,18 +25,69 @@ a{color:var(--cobalto)}
 .cordillera{--suelo:#8fb0c9;padding-top:1rem}
 .inicio{padding-bottom:clamp(60px,12vw,130px)}
 .esclerofilo{--suelo:#e2cd7f;padding-top:1rem}
+.matorral{--suelo:#c98f55;padding-top:1rem}
 .sur{--suelo:#1f4f3c;--letra:#fff;padding-top:1rem}
-.cordillera,.esclerofilo{padding-bottom:clamp(80px,14vw,150px)}
+.cordillera,.esclerofilo,.matorral{padding-bottom:clamp(80px,14vw,150px)}
 .paisaje p{margin-top:.5rem;max-width:44ch}
 .habitantes,.vecinas{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(42%,180px),1fr));gap:1.8rem 1rem}
 .habitantes a,.vecinas a{display:flex;flex-direction:column;align-items:center;color:inherit;text-align:center;font-weight:700;text-underline-offset:4px}
 .habitantes img,.vecinas img{display:block;width:100%;height:150px;object-fit:contain;object-position:50% 100%;margin-bottom:.7rem;transition:transform .25s}
 .habitantes a:hover img,.vecinas a:hover img{transform:translateY(-5px)}
-.cordillera .habitantes{grid-template-columns:minmax(0,420px)}
-.cordillera .habitantes img{height:auto;animation:planeo 14s ease-in-out infinite alternate}
+.habitantes li:has(a[href$="condor/"]){grid-column:1/-1;max-width:420px}
+.habitantes a[href$="condor/"] img{height:auto;animation:planeo 14s ease-in-out infinite alternate}
 @keyframes planeo{from{transform:translate(-4%,8px) rotate(-3deg)}to{transform:translate(6%,-10px) rotate(3deg)}}
 .vecinas img{height:110px}
 @media(min-width:760px){.habitantes img{height:200px}}
+
+.marca{display:block;margin-bottom:1rem}
+.puertas{display:flex;flex-wrap:wrap;gap:.8rem;max-width:none!important}
+.boton.claro{background:#fff;color:var(--cobalto)}
+.paisaje.plano{padding:3rem 0}
+.paisaje.plano p{max-width:62ch;margin-top:.8rem}
+
+/* Wiki, mapa y ecosistemas */
+.titular{background:var(--musgo);color:#fff;padding-bottom:2.2rem}
+.titular p{margin-top:1rem}
+.titular form{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin-top:1.6rem;align-items:end}
+.titular .buscar{grid-column:1/-1}
+.titular label{display:grid;gap:.3rem;font-weight:700}
+.titular .solo{max-width:20rem;margin-top:1.4rem}
+.titular input[type=search],.titular select{width:100%;min-height:50px;padding:.5rem .8rem;border:0;border-radius:6px;background:#fff;color:var(--tinta);font:400 1.2rem "Alegreya Sans",sans-serif}
+.titular .casilla{display:flex;align-items:center;gap:.6rem;min-height:48px}
+.casilla input{width:24px;height:24px;margin:0;accent-color:#f2b632}
+.cuenta{margin:1.8rem 0 .4rem;font-weight:700}
+.indice{list-style:none;margin:0 0 3rem;padding:0}
+.indice li{border-bottom:1px solid #c4d2d8}
+.indice a{display:grid;grid-template-columns:76px 1fr;gap:1rem;align-items:center;padding:.9rem 0;color:inherit;text-decoration:none}
+.indice img{width:76px;height:76px;object-fit:contain}
+.indice strong{font:800 1.35rem/1.15 Sansita,sans-serif;margin-right:.3rem;color:var(--cobalto)}
+.indice a:hover strong{text-decoration:underline}
+.linea{display:block;line-height:1.35}
+.datos-fila{font-size:1.02rem;color:#455670}
+.nota{font-size:1.05rem}
+.mapa,.atlas{display:grid;grid-template-columns:minmax(120px,158px) 1fr;gap:1.4rem;margin-top:1.6rem;align-items:start}
+.mapa p+p{margin-top:.9rem}
+.mapa svg,.atlas svg{display:block;width:100%;height:auto}
+.mapa path,.atlas path{fill:#c5d3d9;stroke:var(--esmalte);stroke-width:.8}
+.mapa .si,.atlas .si{fill:var(--musgo)}
+.atlas path{cursor:pointer}
+.puntos circle{fill:#f2b632;stroke:#14263f;stroke-width:.7}
+.clave{display:inline-block;width:16px;height:16px;margin-right:.5rem;vertical-align:-2px}
+.zona{background:var(--musgo)}
+.punto{background:#f2b632;border:2px solid var(--tinta);border-radius:50%}
+.atlas .nota{margin-bottom:1rem}
+@media(max-width:700px){.atlas .indice .linea{display:none}.atlas .indice em{display:block}.atlas .indice a{grid-template-columns:52px 1fr;gap:.7rem;padding:.6rem 0}.atlas .indice img{width:52px;height:52px}}
+.datos dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:.9rem 2rem}
+.datos dt{font-size:1.02rem;color:#455670}
+.datos dd{margin:0;font-weight:700}
+.commons .fotos img{aspect-ratio:3/4;object-fit:cover}
+.commons figcaption{font-size:1rem;overflow-wrap:anywhere}
+
+/* Láminas: fichas con un dibujo fijo */
+.lamina .resumen{font-size:1.35rem;margin-top:1rem;max-width:30ch}
+.cuadro{margin:1.4rem -1.25rem 0;padding:1.5rem;height:320px;display:grid;grid-template-rows:minmax(0,1fr);place-items:end center;background:linear-gradient(var(--cielo) 78%,var(--suelo) 78%)}
+.cuadro img{height:100%;max-width:100%;object-fit:contain;object-position:50% 100%}
+@media(min-width:860px){.lamina .cuadro{margin:0;height:420px}}
 
 /* Fotos */
 .fotos-paso{position:relative;aspect-ratio:3/2;overflow:hidden;background:#000}

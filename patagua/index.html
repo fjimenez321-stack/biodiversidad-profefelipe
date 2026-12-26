@@ -8,7 +8,7 @@
 <meta property="og:image" content="https://fjimenez321-stack.github.io/biodiversidad-profefelipe/patagua/fotos/paso-flor.jpg">
 <meta property="og:title" content="Patagua: de campana blanca a cápsula roja">
 <meta property="og:description" content="Mira, foto a foto, cómo una flor de patagua se convierte en árbol.">
-<link rel="icon" href="../base/arte/ranita.svg" type="image/svg+xml">
+<link rel="icon" href="../base/arte/logo.svg" type="image/svg+xml">
 <link rel="preload" href="../base/fuentes/sansita-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../base/estilo.css">
 </head>
@@ -44,6 +44,10 @@
   </div>
 </header>
 <main>
+  <section class="seccion ancho datos">
+    <h2>En breve</h2>
+    <dl data-datos="patagua"></dl>
+  </section>
   <section class="seccion ancho">
     <h2>Míralo de cerca</h2>
     <ul class="fotos" tabindex="0" aria-label="Fotos, desliza hacia el lado">
@@ -59,7 +63,7 @@
   </section>
   <section class="seccion ancho">
     <h2>Vive con los pies en el agua</h2>
-    <p>Solo crece en Chile, a orillas de esteros y en el fondo de las quebradas, entre Quillota y Arauco. En la Región de Valparaíso está en el Parque Nacional La Campana.</p><svg class="franja" viewBox="0 0 560 120" role="img" aria-label="Franja de Chile de norte a sur. La patagua vive entre las regiones de Valparaíso y Biobío."><rect x="10" y="40" width="540" height="26" rx="13" fill="#c9d8de"/><rect x="226" y="34" width="70" height="38" rx="8" fill="#1f5a3d"/><g fill="#14263f" font-family="Alegreya Sans,sans-serif" font-size="21"><text x="10" y="100" text-anchor="start">Arica</text><text x="234" y="22" text-anchor="middle">Santiago</text><text x="550" y="100" text-anchor="end">Cabo de Hornos</text><text x="222" y="100" text-anchor="end" font-weight="700">Valparaíso</text><text x="300" y="100" text-anchor="start" font-weight="700">Biobío</text></g><path d="M234 28v12" stroke="#14263f" stroke-width="2"/></svg>
+    <p>Solo crece en Chile, a orillas de esteros y en el fondo de las quebradas, entre Quillota y Arauco. En la Región de Valparaíso está en el Parque Nacional La Campana.</p><div class="mapa" data-especie="patagua"></div>
   </section>
   <section class="seccion ancho">
     <h2>Depende de quebradas sanas</h2>
@@ -68,6 +72,11 @@
   <section class="seccion ancho">
     <h2>Qué puedes hacer</h2>
     <p>No botes basura ni escombros en las quebradas. Si quieres sembrarla, junta los frutos apenas empiecen a abrirse, siempre con permiso del dueño del lugar y nunca en un parque.</p>
+  </section>
+  <section class="seccion ancho commons" data-categoria="Crinodendron patagua" hidden>
+    <h2>Más fotos</h2>
+    <ul class="fotos" tabindex="0" aria-label="Fotos de Wikimedia Commons, desliza hacia el lado"></ul>
+    <p class="credito">Fotos de Wikimedia Commons. Cada una indica su autor y su licencia.</p>
   </section>
   <section class="pausa"><div class="ancho">
     <h2>Para observar</h2>
@@ -92,6 +101,9 @@
 <footer class="pie"><div class="ancho">
   <ul>
     <li><a href="../">Recorrido</a></li>
+    <li><a href="../especies/">Wiki de especies</a></li>
+    <li><a href="../mapa/">Mapa</a></li>
+    <li><a href="../ecosistemas/">Ecosistemas</a></li>
     <li><a href="../materiales/">Material de estudio</a></li>
     <li><a href="https://github.com/fjimenez321-stack/biodiversidad-profefelipe">Código del sitio</a></li>
   </ul>
@@ -99,6 +111,9 @@
 </div></footer>
 <script src="../base/especies.js"></script>
 <script src="../base/recorrido.js"></script>
+<script src="../base/regiones.js"></script>
+<script src="../base/mapa.js"></script>
+<script src="../base/fuentes-abiertas.js"></script>
 <script src="../base/pasos.js"></script>
 </body>
 </html>

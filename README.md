@@ -7,14 +7,15 @@ Es HTML, CSS y JavaScript sin instalación ni compilación.
 ## Estructura
 
 - `index.html`: portada, un recorrido por ecosistemas
+- `especies/`: wiki con buscador y filtros
+- `mapa/`: especies por región
+- `ecosistemas/`: qué define a cada ecosistema
 - `materiales/`: sección donde se compra el material de estudio
-- `ranita/`, `pudu/`, `condor/`, `belloto/`, `quillay/`, `peumo/`, `patagua/`, `chequen/`, `martin-pescador/`: una carpeta por especie
-  - `index.html`: textos y escena
-  - `escena.css`: qué se mueve en cada paso
-  - `sprites/`: dibujos sueltos (la ranita todavía tiene el suyo dentro de `index.html`)
-  - `fotos/`: fotos reales (quillay, patagua y chequén)
+- Una carpeta por especie: `index.html` (textos), `sprites/` (dibujos) y, en algunas, `escena.css` (animación) o `fotos/`
 - `plantilla/`: ficha vacía para copiar
-- `base/`: lista de especies y ecosistemas (`especies.js`), estilo, tipografías y motor de pasos
+- `base/especies.js`: **la base de datos**. Portada, wiki, mapa y fichas salen de aquí
+- `base/`: también estilo, tipografías, regiones y código común
+- `IDENTIDAD.md`: colores, letras, dibujos y tono
 
 ## Reemplazar un dibujo
 
@@ -33,11 +34,17 @@ Es HTML, CSS y JavaScript sin instalación ni compilación.
 
 ## Agregar una especie
 
-1. Copia `plantilla/` con el nombre corto de la especie.
+1. Copia `plantilla/` con el nombre corto de la especie y cambia `CARPETA` por ese nombre.
 2. Escribe la ficha y agrega sus fuentes.
-3. Agrégala en `base/especies.js`, con su ecosistema (`eco`). Para un ecosistema nuevo, súmalo ahí y dale color en `base/estilo.css`.
+3. Agrega una línea en `base/especies.js`. Con eso aparece en la portada, la wiki y el mapa.
 
 No cambies el nombre de una carpeta cuyo QR ya esté impreso: el enlace dejaría de funcionar.
+
+## Datos y fotos de otras fuentes
+
+- **iNaturalist**: los puntos del mapa se piden en vivo a su API (registros verificados, en Chile). De ahí **no** usamos fotos: por defecto tienen licencia no comercial, y este sitio tiene una sección de venta.
+- **Wikimedia Commons**: la sección «Más fotos» muestra la categoría de cada especie con autor y licencia. No están copiadas en este repositorio. Para imprimir una, revisa su licencia y respeta sus condiciones.
+- **Regiones**: Biblioteca del Congreso Nacional, vía `react-chile-map` (MIT).
 
 ## Material de estudio
 

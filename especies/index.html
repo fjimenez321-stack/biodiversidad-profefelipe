@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wiki de especies de Chile</title>
+<meta name="description" content="Busca flora y fauna nativa de Chile por nombre, grupo, ecosistema o región.">
+<meta property="og:title" content="Wiki de especies de Chile">
+<meta property="og:description" content="Busca flora y fauna nativa de Chile por nombre, grupo, ecosistema o región.">
+<meta property="og:image" content="https://fjimenez321-stack.github.io/biodiversidad-profefelipe/base/arte/portada.jpg">
+<link rel="icon" href="../base/arte/logo.svg" type="image/svg+xml">
+<link rel="preload" href="../base/fuentes/sansita-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../base/estilo.css">
+</head>
+<body>
+<header class="titular"><div class="ancho">
+  <a class="volver" href="../">Volver al recorrido</a>
+  <h1>Wiki de especies</h1>
+  <form id="filtros" role="search">
+    <label class="buscar">Buscar por nombre<input type="search" name="q" autocomplete="off" placeholder="Quillay, loica, Pudu puda…"></label>
+    <label>Grupo<select name="grupo"><option value="">Todos</option></select></label>
+    <label>Ecosistema<select name="eco"><option value="">Todos</option></select></label>
+    <label>Región<select name="region"><option value="">Todas</option></select></label>
+    <label class="casilla"><input type="checkbox" name="endemica"> Solo viven en Chile</label>
+    <label class="casilla"><input type="checkbox" name="riesgo"> Con problemas de conservación</label>
+  </form>
+</div></header>
+<main class="ancho">
+  <p class="cuenta" id="cuenta" role="status"></p>
+  <ul class="indice" id="indice"></ul>
+</main>
+<footer class="pie"><div class="ancho">
+  <ul>
+    <li><a href="../">Recorrido</a></li>
+    <li><a href="../especies/">Wiki de especies</a></li>
+    <li><a href="../mapa/">Mapa</a></li>
+    <li><a href="../ecosistemas/">Ecosistemas</a></li>
+    <li><a href="../materiales/">Material de estudio</a></li>
+    <li><a href="https://github.com/fjimenez321-stack/biodiversidad-profefelipe">Código del sitio</a></li>
+  </ul>
+  <p>Un proyecto sin fines de lucro de Felipe Jiménez, profesor de Biología y Ciencias.</p>
+</div></footer>
+<script src="../base/especies.js"></script>
+<script src="../base/regiones.js"></script>
+<script src="../base/wiki.js"></script>
+</body>
+</html>

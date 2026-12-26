@@ -7,7 +7,7 @@
 <meta name="description" content="Conoce al peumo, el árbol de la quebrada, y mira qué le pasa cuando falta la lluvia.">
 <meta property="og:title" content="Peumo: hojas de dos colores y frutos rojos">
 <meta property="og:description" content="Conoce al peumo, el árbol de la quebrada, y mira qué le pasa cuando falta la lluvia.">
-<link rel="icon" href="../base/arte/ranita.svg" type="image/svg+xml">
+<link rel="icon" href="../base/arte/logo.svg" type="image/svg+xml">
 <link rel="preload" href="../base/fuentes/sansita-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../base/estilo.css">
 <link rel="stylesheet" href="escena.css">
@@ -38,13 +38,17 @@
   </div>
 </header>
 <main>
+  <section class="seccion ancho datos">
+    <h2>En breve</h2>
+    <dl data-datos="peumo"></dl>
+  </section>
   <section class="seccion ancho">
     <h2>Un fruto con truco</h2>
     <p>El fruto es comestible, pero crudo es amargo y deja la boca áspera. Por eso se acostumbra cocerlo. No comas frutos silvestres sin un adulto que los sepa reconocer.</p>
   </section>
   <section class="seccion ancho">
     <h2>Solo crece en Chile</h2>
-    <p>Va desde Coquimbo hasta Los Ríos, en ambas cordilleras y en el valle central. En la Región de Valparaíso está en el Parque Nacional La Campana y en la Reserva Lago Peñuelas.</p><svg class="franja" viewBox="0 0 560 120" role="img" aria-label="Franja de Chile de norte a sur. El peumo vive entre Coquimbo y Los Ríos."><rect x="10" y="40" width="540" height="26" rx="13" fill="#c9d8de"/><rect x="185" y="34" width="143" height="38" rx="8" fill="#1f5a3d"/><g fill="#14263f" font-family="Alegreya Sans,sans-serif" font-size="21"><text x="10" y="100" text-anchor="start">Arica</text><text x="234" y="22" text-anchor="middle">Santiago</text><text x="550" y="100" text-anchor="end">Cabo de Hornos</text><text x="231" y="100" text-anchor="end" font-weight="700">Coquimbo</text><text x="284" y="100" text-anchor="start" font-weight="700">Los Ríos</text></g><path d="M234 28v12" stroke="#14263f" stroke-width="2"/></svg>
+    <p>Va desde Coquimbo hasta Los Ríos, en ambas cordilleras y en el valle central. En la Región de Valparaíso está en el Parque Nacional La Campana y en la Reserva Lago Peñuelas.</p><div class="mapa" data-especie="peumo"></div>
   </section>
   <section class="seccion ancho">
     <h2>¿Aguanta la sequía?</h2>
@@ -53,6 +57,11 @@
   <section class="seccion ancho">
     <h2>Qué puedes hacer</h2>
     <p>Nunca hagas fuego en el cerro. En las quebradas, camina por el sendero: ahí crecen los peumos nuevos.</p>
+  </section>
+  <section class="seccion ancho commons" data-categoria="Cryptocarya alba" hidden>
+    <h2>Más fotos</h2>
+    <ul class="fotos" tabindex="0" aria-label="Fotos de Wikimedia Commons, desliza hacia el lado"></ul>
+    <p class="credito">Fotos de Wikimedia Commons. Cada una indica su autor y su licencia.</p>
   </section>
   <section class="pausa"><div class="ancho">
     <h2>Para observar</h2>
@@ -80,6 +89,9 @@
 <footer class="pie"><div class="ancho">
   <ul>
     <li><a href="../">Recorrido</a></li>
+    <li><a href="../especies/">Wiki de especies</a></li>
+    <li><a href="../mapa/">Mapa</a></li>
+    <li><a href="../ecosistemas/">Ecosistemas</a></li>
     <li><a href="../materiales/">Material de estudio</a></li>
     <li><a href="https://github.com/fjimenez321-stack/biodiversidad-profefelipe">Código del sitio</a></li>
   </ul>
@@ -87,6 +99,9 @@
 </div></footer>
 <script src="../base/especies.js"></script>
 <script src="../base/recorrido.js"></script>
+<script src="../base/regiones.js"></script>
+<script src="../base/mapa.js"></script>
+<script src="../base/fuentes-abiertas.js"></script>
 <script src="../base/pasos.js"></script>
 </body>
 </html>

@@ -18,6 +18,10 @@
       </section>`).join("");
   }
 
+  document.querySelectorAll(".habitantes[data-eco]").forEach((ul) => {
+    ul.innerHTML = ESPECIES.filter((e) => e.eco === ul.dataset.eco).map((e) => item(e, "../")).join("");
+  });
+
   const vecinas = document.querySelector(".vecinas");
   if (vecinas) {
     const i = ESPECIES.findIndex((e) => e.carpeta === vecinas.dataset.actual);
