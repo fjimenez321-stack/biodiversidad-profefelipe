@@ -1,6 +1,6 @@
 // Página de parques nacionales: mapa, buscador y fotos en vivo de lo que se ha registrado en cada parque.
 (() => {
-  const { PARQUES, REGIONES, ESPECIES } = window;
+  const { PARQUES, REGIONES, ESPECIES, VISITA } = window;
   const f = document.getElementById("filtros"), lista = document.getElementById("lista"), atlas = document.getElementById("atlas");
   const plano = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   const num = (n) => n.toLocaleString("es-CL");
@@ -12,7 +12,7 @@
   REGIONES.filter((r) => PARQUES.some((p) => p.regiones.includes(r.id))).forEach((r) => f.region.add(new Option(r.nombre, r.id)));
   ESPECIES.filter((e) => PARQUES.some((p) => p.especies?.includes(e.carpeta))).sort((a, b) => a.nombre.localeCompare(b.nombre, "es")).forEach((e) => f.especie.add(new Option(e.nombre, e.carpeta)));
   const pre = new URLSearchParams(location.search);
-  ["q", "region", "especie"].forEach((k) => { if (pre.get(k)) f[k].value = pre.get(k); });
+  ["q", "region", "especie", "visita"].forEach((k) => { if (pre.get(k)) f[k].value = pre.get(k); });
 
   // Cada círculo mide según la superficie del parque. Los chicos se dibujan encima.
   atlas.innerHTML = `<svg viewBox="0 0 158 786" role="img" aria-label="Mapa de Chile con los parques nacionales. La lista de al lado tiene la misma información.">
@@ -40,11 +40,30 @@
         nodo("figcaption", {}, nodo("strong", { textContent: nombre(x.taxon) }), nodo("br"), `${x.user?.name || x.user?.login || "Autor en iNaturalist"}, ${h.license_code === "cc0" ? "CC0" : h.license_code.toUpperCase().replace("CC-", "CC ")}`)))))] : []));
   };
 
+  // Cómo visitar cada parque. Los datos están en parques-visita.js, con la fecha en que se revisaron.
+  const ESTADO = { entrada: "Con entrada", gratis: "Entrada gratis", registro: "Con registro al llegar", permiso: "Solo con autorización", cerrado: "No recibe visitas", consultar: "Pregunta antes de ir" };
+  const visita = (p) => {
+    const v = VISITA[p.id], dl = nodo("dl", { className: "visita" });
+    const fila = (t, x) => { const l = [].concat(x || []); if (l.length) dl.append(nodo("dt", { textContent: t }), ...l.map((y) => nodo("dd", {}, ...[].concat(y)))); };
+    const pesos = (n) => `$${num(n).replace(/^(\d)(\d{3})$/, "$1.$2")}`;
+    fila("Horario", v.horario);
+    fila("Último ingreso", v.ultimo && v.ultimo[0].toUpperCase() + v.ultimo.slice(1) + ".");
+    fila("Costo", v.precio ? `${pesos(v.precio)} por adulto chileno${v.extranjero ? ` y ${pesos(v.extranjero)} por adulto extranjero` : ""}, tarifa 2026. En 2027 se reajusta.` : v.estado === "gratis" ? "Sin costo." : v.estado === "entrada" ? "Se paga entrada. Mira el valor vigente en la página de compra." : null);
+    fila("Cómo se visita", v.pasos);
+    fila("Cómo llegar", v.llegar);
+    fila("En locomoción pública", v.bus);
+    fila("En auto", v.auto);
+    fila("Ten en cuenta", v.ojo);
+    if (v.estado === "consultar") fila(v.horario ? "Costo" : "Horario y costo", "No encontramos el dato oficial. Escribe a CONAF antes de viajar.");
+    const link = [v.pases && [p.id === "rapa-nui" ? "Sitio de entradas de Rapa Nui" : "Comprar entrada en Pases Parques", v.pases], v.pases2, v.conaf ? ["Ficha de CONAF", v.conaf] : ["Parques en el sitio de CONAF", "https://www.conaf.cl/parques-nacionales/nuestros-parques/"]].filter(Boolean);
+    return [nodo("h3", { textContent: "Cómo visitarlo" }), dl, nodo("p", { className: "enlaces-visita" }, ...link.map(([t, h]) => nodo("a", { href: h, textContent: t })))];
+  };
+
   const ficha = (p) => {
     const caja = nodo("div", { className: "vivo" });
     const d = nodo("details", { id: p.id, className: "parque" },
-      nodo("summary", {}, nodo("strong", { textContent: p.nombre }), nodo("span", { className: "linea datos-fila", textContent: `${p.regiones.map(region).join(" y ")}. ${num(p.ha)} hectáreas.` })),
-      nodo("p", { textContent: p.texto }));
+      nodo("summary", {}, nodo("strong", { textContent: p.nombre }), nodo("span", { className: "linea datos-fila", textContent: `${p.regiones.map(region).join(" y ")}. ${num(p.ha)} hectáreas. ${ESTADO[VISITA[p.id].estado]}.` })),
+      nodo("p", { textContent: p.texto }), ...visita(p), nodo("h3", { textContent: "Qué vive ahí" }));
     if (p.especies?.length) d.append(nodo("p", { className: "enlaces" }, "Con ficha aquí: ", ...p.especies.flatMap((c, i) => [i ? ", " : "", nodo("a", { href: `../${c}/`, textContent: ESPECIES.find((e) => e.carpeta === c).nombre.toLowerCase() })]), "."));
     if (p.inat) {
       const ver = `https://inaturalist.mma.gob.cl/observations?place_id=${p.inat}`;
@@ -62,11 +81,12 @@
   const fichas = PARQUES.map((p) => ({ p, d: ficha(p), t: plano(`${p.nombre} ${p.texto} ${p.regiones.map(region).join(" ")}`) }));
   lista.append(...fichas.map((x) => x.d));
 
+  const como = (v) => ({ "": true, entrada: v.estado === "entrada", libre: ["gratis", "registro"].includes(v.estado), bus: !!v.bus && !v.bus.startsWith("No hay"), no: ["cerrado", "permiso"].includes(v.estado) })[f.visita.value];
   const filtrar = () => {
     const q = plano(f.q.value.trim());
     let n = 0;
     fichas.forEach(({ p, d, t }) => {
-      const si = (!q || t.includes(q)) && (!f.region.value || p.regiones.includes(f.region.value)) && (!f.especie.value || !!p.especies?.includes(f.especie.value));
+      const si = (!q || t.includes(q)) && (!f.region.value || p.regiones.includes(f.region.value)) && (!f.especie.value || !!p.especies?.includes(f.especie.value)) && como(VISITA[p.id]);
       d.hidden = !si; n += si;
       atlas.querySelector(`[data-p="${p.id}"]`)?.classList.toggle("fuera", !si);
     });

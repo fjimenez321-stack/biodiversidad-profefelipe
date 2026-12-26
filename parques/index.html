@@ -21,6 +21,7 @@
     <label class="buscar">Buscar<input type="search" name="q" placeholder="La Campana, volcán, flamencos" autocomplete="off"></label>
     <label>Región<select name="region"><option value="">Todas</option></select></label>
     <label>Especie registrada<select name="especie"><option value="">Todas</option></select></label>
+    <label>Cómo se entra<select name="visita"><option value="">Todos</option><option value="entrada">Con entrada pagada</option><option value="libre">Gratis o con registro</option><option value="bus">Con datos de locomoción pública</option><option value="no">Sin visitas o con autorización</option></select></label>
   </form>
 </div></header>
 <main>
@@ -42,15 +43,42 @@
     <h2>Para pensar</h2>
     <p>¿Por qué los parques más grandes están donde casi no vive nadie?</p>
     <details><summary>Leer una respuesta posible</summary><p>Es más fácil proteger tierras que nadie quiere cultivar o edificar. Así se cuida mucha superficie, pero no siempre los ecosistemas más amenazados.</p></details>
-    <h2>Antes de ir</h2>
-    <p>Pregunta por senderos abiertos, clima y entrada. No enciendas fuego, no lleves mascotas, vuelve con tu basura y no saques nada, tampoco semillas ni piedras.</p>
-    <p class="nota">Las entradas se compran en <a href="https://www.pasesparques.cl/">Pases Parques</a>. Hoy los administra CONAF. Desde marzo de 2027 pasarían al Servicio de Biodiversidad y Áreas Protegidas (SBAP).</p>
+    <h2 id="antes">Antes de ir</h2>
+    <p>Abre cada parque de la lista para ver su horario, costo y cómo llegar. Esto vale para casi todos:</p>
+    <h3>La entrada</h3>
+    <ul class="lista">
+      <li>Se compra antes de ir, en <a href="https://www.pasesparques.cl/">Pases Parques</a>. Eliges parque, día y tipo de visitante, pagas y te llega un pase al correo.</li>
+      <li>Cada pase es personal. Llévalo impreso o en el teléfono, junto con tu cédula de identidad.</li>
+      <li>Los cupos por día son limitados. En verano, fines de semana y feriados, compra con anticipación.</li>
+      <li>Si llegas después del último ingreso, no entras y no te devuelven el dinero.</li>
+      <li>Puedes pedir cambio de fecha hasta 24 horas antes, a <a href="mailto:info.pases@conaf.cl">info.pases@conaf.cl</a>. Solo hay devolución si el parque cierra.</li>
+      <li>Los valores de esta página son de 2026 y se reajustan para 2027. Los extranjeros pagan más.</li>
+    </ul>
+    <h3>En locomoción pública</h3>
+    <ul class="lista">
+      <li>Pocos parques tienen un bus hasta la puerta. Si una ficha no lo menciona, es porque no encontramos un dato oficial.</li>
+      <li>Averigua primero la hora del último bus de vuelta y calcula la visita desde ahí.</li>
+      <li>Pregunta cuánto se camina entre el paradero y la portería. Ese tramo también cuenta para el último ingreso.</li>
+      <li>Guarda el pase y un mapa en el teléfono: en muchos parques no hay señal.</li>
+    </ul>
+    <h3>En auto</h3>
+    <ul class="lista">
+      <li>Llena el estanque en la última ciudad y revisa el neumático de repuesto. Los tramos finales suelen ser de ripio.</li>
+      <li>Pregunta por el estado del camino el día antes. Con nieve pueden exigir cadenas o 4x4.</li>
+      <li>Si van varios, compartan auto: hay menos ruido, menos polvo y más espacio para estacionar.</li>
+    </ul>
+    <h3>Con un curso</h3>
+    <p>Los colegios pueden pedir ingreso gratuito si la visita es pedagógica, no un paseo de curso. Se solicita con anticipación en el <a href="https://forms.gle/9MKsmCHRPENx4UGw8">formulario de CONAF</a>, que evalúa cada región.</p>
+    <h3>Dentro del parque</h3>
+    <p>No enciendas fuego, no lleves mascotas ni drones y no alimentes a los animales. Vuelve con tu basura y no saques nada, tampoco semillas ni piedras.</p>
+    <p class="nota">Horarios, costos y accesos revisados el 26 de diciembre de 2026 en CONAF y Pases Parques. Cambian por clima, temporada o seguridad: confírmalos antes de salir. Los consejos de transporte generales son nuestros. Hoy los parques los administra CONAF. Desde marzo de 2027 pasarían al Servicio de Biodiversidad y Áreas Protegidas (SBAP).</p>
   </div></section>
   <section class="seccion ancho fuentes" style="padding-bottom:3rem">
     <h2>Fuentes</h2>
     <ul class="lista">
       <li><a href="https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio%2F10221%2F38153%2F1%2FBCN_Listado_de_areas_de_proteccion_Chile_2026_Final.pdf">Listado de áreas de protección de Chile, Biblioteca del Congreso Nacional, marzo de 2026</a></li>
       <li><a href="https://www.conaf.cl/parques-nacionales/nuestros-parques/">Nuestros parques, CONAF</a></li>
+      <li><a href="https://www.pasesparques.cl/es/faq">Preguntas frecuentes, Pases Parques</a></li>
       <li><a href="https://www.latercera.com/nacional/noticia/postergan-hasta-marzo-de-2027-el-traspaso-de-conaf-al-sbap-en-medio-de-presiones-levantadas-por-los-guardaparques/">Traspaso de los parques al SBAP, La Tercera</a></li>
       <li>Especies y fotos: <a href="https://inaturalist.mma.gob.cl/">iNaturalist Chile</a>. Los límites de cada parque en esa plataforma son aproximados.</li>
     </ul>
@@ -73,6 +101,7 @@
 <script src="../base/especies.js"></script>
 <script src="../base/regiones.js"></script>
 <script src="../base/parques-datos.js"></script>
+<script src="../base/parques-visita.js"></script>
 <script src="../base/parques.js"></script>
 </body>
 </html>
