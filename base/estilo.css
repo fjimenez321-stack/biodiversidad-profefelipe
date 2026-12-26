@@ -107,7 +107,7 @@ a{color:var(--cobalto)}
 .pausa h2:not(:first-child){margin-top:2rem}
 .pausa details{margin-top:.8rem;max-width:62ch}
 .pausa summary{cursor:pointer;font-weight:700;color:var(--cobalto);padding:.6rem 0}
-.contemplar{margin-top:1rem;min-height:48px;padding:0;border:0;background:none;color:#fff;font:700 1.15rem "Alegreya Sans",sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.contemplar{justify-self:start;margin-top:1rem;min-height:48px;padding:0;border:0;background:none;color:#fff;font:700 1.15rem "Alegreya Sans",sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 .sala{width:100vw;height:100dvh;max-width:none;max-height:none;border:0;padding:0;margin:0;background:#0b1a16}
 .sala[open]{display:grid;place-items:center}
 .sala>svg,.sala>.fotos-paso{width:100%;height:auto;max-height:100dvh;margin:0}
