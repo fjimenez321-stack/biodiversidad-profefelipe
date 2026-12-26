@@ -54,7 +54,7 @@
     fila("En locomoción pública", v.bus);
     fila("En auto", v.auto);
     fila("Ten en cuenta", v.ojo);
-    if (v.estado === "consultar") fila(v.horario ? "Costo" : "Horario y costo", "No encontramos el dato oficial. Escribe a CONAF antes de viajar.");
+    if (v.estado === "consultar") fila(v.horario ? "Costo" : "Horario y costo", "Aún no tenemos el dato confirmado. Pregunta en CONAF antes de viajar.");
     const link = [v.pases && [p.id === "rapa-nui" ? "Sitio de entradas de Rapa Nui" : "Comprar entrada en Pases Parques", v.pases], v.pases2, v.conaf ? ["Ficha de CONAF", v.conaf] : ["Parques en el sitio de CONAF", "https://www.conaf.cl/parques-nacionales/nuestros-parques/"]].filter(Boolean);
     return [nodo("h3", { textContent: "Cómo visitarlo" }), dl, nodo("p", { className: "enlaces-visita" }, ...link.map(([t, h]) => nodo("a", { href: h, textContent: t })))];
   };

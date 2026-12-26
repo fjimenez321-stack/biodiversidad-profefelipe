@@ -221,5 +221,5 @@ a{color:var(--cobalto)}
 .visita dd{margin:.15rem 0 0}
 .enlaces-visita{display:flex;flex-wrap:wrap;gap:0 1.4rem;margin-top:.8rem}
 .enlaces-visita a{padding:.5rem 0;font-weight:700}
-.seccion #antes~h3{font-size:1.4rem;margin:1.8rem 0 .6rem}
+.pausa #antes~h3{font-size:1.4rem;margin:1.8rem 0 .6rem}
 @media(min-width:701px){.visita{display:grid;grid-template-columns:11rem 1fr;gap:.2rem 1.2rem}.visita dt{grid-column:1;margin-top:.4rem}.visita dd{grid-column:2;margin:0}.visita dt+dd{margin-top:.4rem}}
