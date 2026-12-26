@@ -43,7 +43,9 @@ No cambies el nombre de una carpeta cuyo QR ya esté impreso: el enlace dejaría
 ## Datos y fotos de otras fuentes
 
 - **iNaturalist**: mapa, gráficos de flores, frutos o registros por mes, cantos y fotos. Todo se pide en vivo a su API, solo registros verificados. De fotos y sonidos se muestran únicamente los CC0, CC BY y CC BY-SA: los no comerciales quedan fuera porque el sitio tiene una sección de venta.
-- **GBIF**: cuántos ejemplares chilenos guardan los museos y herbarios, y de qué año es el más antiguo.
+- **GBIF**: cuántos ejemplares chilenos guardan los museos y herbarios, y de qué año es el más antiguo. También da la categoría mundial de la UICN que sale en «En breve». GBIF avisa que su API `species` v1 quedó obsoleta y la reemplaza `taxon` v2: si estas secciones desaparecen, hay que migrar `base/fuentes-abiertas.js`.
+- **Ministerio del Medio Ambiente**: la categoría chilena va a mano en `base/especies.js`, desde la [nómina oficial](https://clasificacionespecies.mma.gob.cl/). No tiene API, solo un Excel.
+- **datos.gob.cl**: tiene API (CKAN), pero poca biodiversidad y casi todo antiguo. Revisa la licencia de cada conjunto: algunos no permiten uso comercial.
 - **Wikimedia Commons**: completa «Más fotos» cuando iNaturalist tiene menos de ocho, con autor y licencia. No están copiadas en este repositorio. Si `data-categoria` va vacía, no se usa (así está el degú, porque ahí casi todas son mascotas). Para imprimir una foto, revisa su licencia.
 - **Jardín Botánico Nacional (Flickr)**: solo enlazado. La foto que revisamos es CC BY-NC (no comercial); para mostrarlas aquí, pide permiso al Jardín.
 - **Regiones**: Biblioteca del Congreso Nacional, vía `react-chile-map` (MIT).

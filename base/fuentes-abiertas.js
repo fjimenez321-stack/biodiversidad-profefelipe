@@ -75,10 +75,21 @@
     canto.hidden = false;
   };
 
+  // GBIF guarda la especie con una clave propia. La loica, por ejemplo, está bajo su nombre antiguo.
+  const clave = pedir(`https://api.gbif.org/v1/species/match?strict=true&name=${sp}`).then((t) => (t.rank === "SPECIES" ? t.acceptedUsageKey || t.usageKey : 0)).catch(() => 0);
+
+  // Categoría mundial de la Lista Roja de la UICN, junto a la chilena.
+  const UICN = { EX: "Extinta", EW: "Extinta en estado silvestre", CR: "En Peligro Crítico", EN: "En Peligro", VU: "Vulnerable", NT: "Casi Amenazado", LC: "Preocupación Menor", DD: "Datos insuficientes", NE: "No evaluada" };
+  const cargarMundo = async () => {
+    const k = await clave, dl = document.querySelector("[data-datos]");
+    const c = k && UICN[(await pedir(`https://api.gbif.org/v1/species/${k}/iucnRedListCategory`)).code];
+    if (c && dl) dl.append(nodo("div", {}, nodo("dt", { textContent: "Conservación en el mundo (UICN)" }), nodo("dd", { textContent: c })));
+  };
+  cargarMundo().catch(() => {});
+
   const cargarMuseo = async () => {
-    const t = await pedir(`https://api.gbif.org/v1/species/match?strict=true&name=${sp}`);
-    const k = t.acceptedUsageKey || t.usageKey;
-    if (!k || t.rank !== "SPECIES") return;
+    const k = await clave;
+    if (!k) return;
     const q = `taxon_key=${k}&country=CL&basis_of_record=PRESERVED_SPECIMEN`;
     const d = await pedir(`https://api.gbif.org/v1/occurrence/search?taxonKey=${k}&country=CL&basisOfRecord=PRESERVED_SPECIMEN&limit=0&facet=year&facetLimit=400`);
     if (!d.count) return;
