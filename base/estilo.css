@@ -176,3 +176,28 @@ a{color:var(--cobalto)}
 .porvenir{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:2rem;margin-top:1.4rem}
 .porvenir h3{font-size:1.4rem;margin:.9rem 0 .4rem}
 .porvenir .vista{margin:0}
+
+/* Parques nacionales */
+.parque{border-bottom:1px solid #c4d2d8;scroll-margin-top:1rem}
+.parque summary{cursor:pointer;padding:.9rem 0;list-style:none}
+.parque summary::-webkit-details-marker{display:none}
+.parque summary strong{font:800 1.35rem/1.15 Sansita,sans-serif;color:var(--cobalto);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.parque[open]{padding-bottom:1.3rem}
+.parque>p{margin-bottom:.7rem}
+.parque .fotos{margin:.8rem 0;padding:0 0 .6rem;scroll-padding:0}
+.parque .fotos li{flex-basis:min(52vw,190px)}
+.parque .fotos img{aspect-ratio:1;object-fit:cover;background:#c5d3d9}
+.parque figcaption{font-size:1rem;overflow-wrap:anywhere}
+.atlas.parques path{cursor:default}
+.parque-puntos circle{fill:#f2b632;fill-opacity:.85;stroke:var(--tinta);stroke-width:.8;cursor:pointer}
+.parque-puntos .fuera{opacity:.18}
+.parque-puntos .abierto{fill:var(--copihue);fill-opacity:1}
+.atlas.parques>div{min-width:0}
+.atlas.parques #atlas{position:sticky;top:1rem}
+.atlas.parques #atlas .nota{margin-top:.5rem}
+@media(min-width:701px){.atlas.parques{grid-template-columns:150px 1fr;gap:2.5rem}}
+@media(max-width:700px){.atlas.parques{grid-template-columns:104px 1fr;gap:1rem}.atlas.parques .nota{font-size:1rem}}
+.reparto{list-style:none;margin:1.2rem 0;padding:0;max-width:640px;display:grid;gap:.8rem}
+.reparto li{display:grid;grid-template-columns:1fr auto;gap:.2rem 1rem}
+.reparto b{grid-column:1/-1;grid-row:2;height:18px;width:max(2px,var(--p));background:var(--musgo);border-radius:0 4px 4px 0}
+.en-parques{margin-top:1.2rem}

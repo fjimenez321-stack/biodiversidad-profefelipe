@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parques nacionales de Chile</title>
+<meta name="description" content="Los 46 parques nacionales de Chile: dónde están, qué protegen y qué especies se han registrado en ellos.">
+<meta property="og:title" content="Parques nacionales de Chile">
+<meta property="og:description" content="Los 46 parques nacionales de Chile: dónde están, qué protegen y qué especies se han registrado en ellos.">
+<meta property="og:image" content="https://fjimenez321-stack.github.io/biodiversidad-profefelipe/base/arte/portada.jpg">
+<link rel="icon" href="../base/arte/logo.svg" type="image/svg+xml">
+<link rel="preload" href="../base/fuentes/sansita-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../base/estilo.css">
+</head>
+<body>
+<header class="titular"><div class="ancho">
+  <a class="volver" href="../">Volver al recorrido</a>
+  <h1>Parques nacionales</h1>
+  <p>Chile tiene 46. Juntos suman más de 13 millones de hectáreas donde los seres vivos van primero.</p>
+  <form id="filtros" role="search">
+    <label class="buscar">Buscar<input type="search" name="q" placeholder="La Campana, volcán, flamencos" autocomplete="off"></label>
+    <label>Región<select name="region"><option value="">Todas</option></select></label>
+    <label>Especie registrada<select name="especie"><option value="">Todas</option></select></label>
+  </form>
+</div></header>
+<main>
+  <div class="ancho atlas parques">
+    <div id="atlas"></div>
+    <div>
+      <p class="cuenta" id="cuenta" role="status"></p>
+      <div id="lista"></div>
+    </div>
+  </div>
+  <section class="seccion ancho">
+    <h2>No están repartidos por igual</h2>
+    <p>Esta es la parte de la superficie de los parques que hay en cada zona del continente:</p>
+    <ul class="reparto"><li><span>Norte</span><b style="--p:6.79%"></b><strong>6,8%</strong></li><li><span>Centro</span><b style="--p:0.77%"></b><strong>0,8%</strong></li><li><span>Sur</span><b style="--p:11.04%"></b><strong>11,0%</strong></li><li><span>Aysén y Magallanes</span><b style="--p:81.28%"></b><strong>81,3%</strong></li></ul>
+    <p>La zona central, de Valparaíso a Ñuble, tiene menos del 1%. Es donde vive la mayoría de la gente y donde está el bosque esclerófilo.</p>
+    <p class="nota">Cálculo propio con las superficies oficiales. Las islas oceánicas suman otro 0,1%. Un parque que cruza dos zonas se cuenta en la primera región de su ficha.</p>
+  </section>
+  <section class="pausa"><div class="ancho">
+    <h2>Para pensar</h2>
+    <p>¿Por qué los parques más grandes están donde casi no vive nadie?</p>
+    <details><summary>Leer una respuesta posible</summary><p>Es más fácil proteger tierras que nadie quiere cultivar o edificar. Así se cuida mucha superficie, pero no siempre los ecosistemas más amenazados.</p></details>
+    <h2>Antes de ir</h2>
+    <p>Pregunta por senderos abiertos, clima y entrada. No enciendas fuego, no lleves mascotas, vuelve con tu basura y no saques nada, tampoco semillas ni piedras.</p>
+    <p class="nota">Las entradas se compran en <a href="https://www.pasesparques.cl/">Pases Parques</a>. Hoy los administra CONAF. Desde marzo de 2027 pasarían al Servicio de Biodiversidad y Áreas Protegidas (SBAP).</p>
+  </div></section>
+  <section class="seccion ancho fuentes" style="padding-bottom:3rem">
+    <h2>Fuentes</h2>
+    <ul class="lista">
+      <li><a href="https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio%2F10221%2F38153%2F1%2FBCN_Listado_de_areas_de_proteccion_Chile_2026_Final.pdf">Listado de áreas de protección de Chile, Biblioteca del Congreso Nacional, marzo de 2026</a></li>
+      <li><a href="https://www.conaf.cl/parques-nacionales/nuestros-parques/">Nuestros parques, CONAF</a></li>
+      <li><a href="https://www.latercera.com/nacional/noticia/postergan-hasta-marzo-de-2027-el-traspaso-de-conaf-al-sbap-en-medio-de-presiones-levantadas-por-los-guardaparques/">Traspaso de los parques al SBAP, La Tercera</a></li>
+      <li>Especies y fotos: <a href="https://inaturalist.mma.gob.cl/">iNaturalist Chile</a>. Los límites de cada parque en esa plataforma son aproximados.</li>
+    </ul>
+    <p class="nota">Mapa referencial de la Biblioteca del Congreso Nacional, sin islas oceánicas ni Territorio Chileno Antártico. No compromete al Estado de Chile en materia de límites y fronteras.</p>
+  </section>
+</main>
+<footer class="pie"><div class="ancho">
+  <ul>
+    <li><a href="../">Recorrido</a></li>
+    <li><a href="../especies/">Wiki de especies</a></li>
+    <li><a href="../mapa/">Mapa</a></li>
+    <li><a href="../ecosistemas/">Ecosistemas</a></li>
+    <li><a href="../parques/">Parques nacionales</a></li>
+    <li><a href="../materiales/">Material de estudio</a></li>
+    <li><a href="https://github.com/fjimenez321-stack/biodiversidad-profefelipe">Código del sitio</a></li>
+  </ul>
+  <p>Un proyecto sin fines de lucro de Felipe Jiménez, profesor de Biología y Ciencias.</p>
+</div></footer>
+<script src="../base/especies.js"></script>
+<script src="../base/regiones.js"></script>
+<script src="../base/parques-datos.js"></script>
+<script src="../base/parques.js"></script>
+</body>
+</html>

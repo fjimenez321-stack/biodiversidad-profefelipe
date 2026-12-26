@@ -125,6 +125,15 @@
     sec.hidden = false;
   };
 
+  // Parques nacionales con registros de la especie (base/parques-datos.js).
+  const cargarParques = async () => {
+    const s = nodo("script", { src: "../base/parques-datos.js" });
+    await new Promise((si, no) => { s.onload = si; s.onerror = no; document.head.append(s); });
+    const l = window.PARQUES.filter((p) => p.especies?.includes(e.carpeta));
+    if (!l.length) return;
+    mapa.after(nodo("p", { className: "en-parques" }, "Parques nacionales con registros: ", ...l.flatMap((p, i) => [i ? (i === l.length - 1 ? " y " : ", ") : "", nodo("a", { href: `../parques/#${p.id}`, textContent: p.nombre })]), "."));
+  };
+
   const fuentes = document.querySelector(".fuentes");
   if (fuentes) {
     const otros = [["Todos los registros en iNaturalist Chile", `https://inaturalist.mma.gob.cl/observations?place_id=7182&taxon_name=${sp}`],
@@ -136,6 +145,6 @@
   new IntersectionObserver((v, o) => {
     if (!v[0].isIntersecting) return;
     o.disconnect();
-    [cargarMeses, cargarCanto, cargarMuseo, cargarFotos].forEach((f) => f().catch(() => {}));
+    [cargarParques, cargarMeses, cargarCanto, cargarMuseo, cargarFotos].forEach((f) => f().catch(() => {}));
   }, { rootMargin: "900px" }).observe(mapa);
 })();
