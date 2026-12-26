@@ -155,3 +155,24 @@ a{color:var(--cobalto)}
 .pie p+p{margin-top:.6rem}
 .fuentes{font-size:1.05rem}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Datos en vivo: meses, cantos */
+.graficos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.8rem 3rem;margin-bottom:1rem}
+.grafico h3,.fuentes h3{font-size:1.3rem;margin-bottom:.6rem}
+.fuentes h3{margin-top:1.6rem}
+.meses{display:grid;grid-template-columns:repeat(12,1fr);max-width:460px}
+.meses button{display:block;padding:0 1px;border:0;background:none;color:inherit;font:400 1rem/1 "Alegreya Sans",sans-serif;cursor:pointer}
+.meses span{display:flex;align-items:flex-end;height:130px;border-bottom:1px solid #9fb2c4}
+.meses i{display:block;width:100%;max-width:24px;margin:auto auto 0;border-radius:4px 4px 0 0;background:var(--barra)}
+.meses small{display:block;padding:.45rem 0;font-size:1rem}
+.meses button:hover small,.meses button:focus small{font-weight:700;text-decoration:underline}
+.lectura{min-height:3em}
+.cantos{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:1.1rem;max-width:520px}
+.cantos audio{display:block;width:100%;margin-bottom:.3rem}
+.vista{margin:1.4rem 0 0;max-width:46rem}
+.vista img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:#8fa6b5}
+.vista figcaption{font-size:1.05rem;margin-top:.5rem}
+.vista a{color:inherit}
+.porvenir{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:2rem;margin-top:1.4rem}
+.porvenir h3{font-size:1.4rem;margin:.9rem 0 .4rem}
+.porvenir .vista{margin:0}

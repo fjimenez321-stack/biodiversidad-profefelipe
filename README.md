@@ -42,8 +42,10 @@ No cambies el nombre de una carpeta cuyo QR ya esté impreso: el enlace dejaría
 
 ## Datos y fotos de otras fuentes
 
-- **iNaturalist**: los puntos del mapa se piden en vivo a su API (registros verificados, en Chile). De ahí **no** usamos fotos: por defecto tienen licencia no comercial, y este sitio tiene una sección de venta.
-- **Wikimedia Commons**: la sección «Más fotos» muestra la categoría de cada especie con autor y licencia. No están copiadas en este repositorio. Para imprimir una, revisa su licencia y respeta sus condiciones.
+- **iNaturalist**: mapa, gráficos de flores, frutos o registros por mes, cantos y fotos. Todo se pide en vivo a su API, solo registros verificados. De fotos y sonidos se muestran únicamente los CC0, CC BY y CC BY-SA: los no comerciales quedan fuera porque el sitio tiene una sección de venta.
+- **GBIF**: cuántos ejemplares chilenos guardan los museos y herbarios, y de qué año es el más antiguo.
+- **Wikimedia Commons**: completa «Más fotos» cuando iNaturalist tiene menos de ocho, con autor y licencia. No están copiadas en este repositorio. Si `data-categoria` va vacía, no se usa (así está el degú, porque ahí casi todas son mascotas). Para imprimir una foto, revisa su licencia.
+- **Jardín Botánico Nacional (Flickr)**: solo enlazado. La foto que revisamos es CC BY-NC (no comercial); para mostrarlas aquí, pide permiso al Jardín.
 - **Regiones**: Biblioteca del Congreso Nacional, vía `react-chile-map` (MIT).
 
 ## Material de estudio
