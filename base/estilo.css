@@ -223,3 +223,22 @@ a{color:var(--cobalto)}
 .enlaces-visita a{padding:.5rem 0;font-weight:700}
 .pausa #antes~h3{font-size:1.4rem;margin:1.8rem 0 .6rem}
 @media(min-width:701px){.visita{display:grid;grid-template-columns:11rem 1fr;gap:.2rem 1.2rem}.visita dt{grid-column:1;margin-top:.4rem}.visita dd{grid-column:2;margin:0}.visita dt+dd{margin-top:.4rem}}
+
+/* Ríos y metales */
+.metales .gratis{margin-top:0}
+.metales .gratis .nota{margin-top:1rem}
+.metales .seccion>h3{font-size:1.4rem;margin:2.2rem 0 .5rem}
+.grupos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:2rem 2.4rem;margin-top:1.6rem}
+.grupos svg{display:block;width:92px;height:84px;margin-bottom:.6rem}
+.grupos h3{font-size:1.4rem;margin-bottom:.4rem}
+.rio{--suelo:#14455a;--letra:#fff;margin-top:3.5rem;padding:3rem 0}
+.rio p{margin-top:.8rem}
+.corte{display:block;width:100%;height:auto;margin:1.6rem 0}
+.motas{animation:deriva 7s ease-in-out infinite alternate}
+@keyframes deriva{to{transform:translate(-26px,10px)}}
+.cadena{margin:0;padding-left:1.5rem;max-width:62ch}
+.cadena li{margin-bottom:.9rem;padding-left:.2rem}
+.cadena li::marker{font-weight:700}
+#cuenca figure{margin:0 0 .7rem}
+#cuenca img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:6px;background:#c5d3d9}
+#cuenca figcaption{font-size:1rem;margin-top:.3rem}
