@@ -8,13 +8,14 @@
 <meta property="og:title" content="Quillay: el árbol que hace espuma">
 <meta property="og:description" content="De una flor en estrella a semillas con alas: así se reparte el quillay por los cerros.">
 <link rel="icon" href="../base/arte/ranita.svg" type="image/svg+xml">
+<link rel="preload" href="../base/fuentes/sansita-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../base/estilo.css">
 <link rel="stylesheet" href="escena.css">
 </head>
 <body>
 <header class="escena" style="--fondo:#5c4a1a">
   <div class="ancho">
-    <a class="volver" href="../">Ver todas las especies</a>
+    <a class="volver" href="../">Volver al recorrido</a>
     <div>
       <h1>Quillay</h1>
       <p class="cientifico">Quillaja saponaria</p>
@@ -69,6 +70,13 @@
     <h2>Qué puedes hacer</h2>
     <p>No le saques corteza a un árbol vivo. Si tienes espacio y sol, planta uno: gasta poca agua cuando ya está crecido y alimenta a las abejas.</p>
   </section>
+  <section class="pausa"><div class="ancho">
+    <h2>Para observar</h2>
+    <p>En la foto de la flor abierta, cuenta cada tipo de pieza. ¿Qué número se repite?</p>
+    <h2>Para pensar</h2>
+    <p>La flor y el fruto tienen cinco puntas. ¿Es coincidencia?</p>
+    <details><summary>Leer una respuesta posible</summary><p>No. El fruto se forma a partir del centro de la flor, que ya tenía cinco partes.</p></details>
+  </div></section>
   <section class="seccion ancho fuentes">
     <h2>Fuentes</h2>
     <ul class="lista">
@@ -80,17 +88,21 @@
       <li><a href="https://es.mongabay.com/2026/01/chile-demanda-vacunas-arbol-jabon-dispara-amenazas/">La demanda de vacunas y el quillay, Mongabay</a></li>
     </ul>
   </section>
-  <section class="coleccion"><div class="ancho">
-    <h2>Las otras especies</h2>
-    <ul class="repisa" data-raiz="../" data-actual="quillay"></ul>
+  <section class="camino"><div class="ancho">
+    <h2>Sigue caminando</h2>
+    <ul class="vecinas" data-actual="quillay"></ul>
   </div></section>
 </main>
 <footer class="pie"><div class="ancho">
-  <p>Hecho por Felipe Jiménez, profesor de Biología y Ciencias.</p>
-  <p><a href="https://tetazas.vercel.app">Ver los tazones en Té-tazas</a></p>
+  <ul>
+    <li><a href="../">Recorrido</a></li>
+    <li><a href="../materiales/">Material de estudio</a></li>
+    <li><a href="https://github.com/fjimenez321-stack/biodiversidad-profefelipe">Código del sitio</a></li>
+  </ul>
+  <p>Un proyecto sin fines de lucro de Felipe Jiménez, profesor de Biología y Ciencias.</p>
 </div></footer>
 <script src="../base/especies.js"></script>
-<script src="../base/repisa.js"></script>
+<script src="../base/recorrido.js"></script>
 <script src="../base/pasos.js"></script>
 </body>
 </html>

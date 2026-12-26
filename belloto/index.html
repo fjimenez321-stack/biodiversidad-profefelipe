@@ -8,13 +8,14 @@
 <meta property="og:title" content="Belloto del norte: un gigante que solo existe en Chile">
 <meta property="og:description" content="De un fruto en la quebrada a un árbol de 25 metros: así crece el belloto del norte.">
 <link rel="icon" href="../base/arte/ranita.svg" type="image/svg+xml">
+<link rel="preload" href="../base/fuentes/sansita-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../base/estilo.css">
 <link rel="stylesheet" href="escena.css">
 </head>
 <body>
 <header class="escena" style="--fondo:#2b5427">
   <div class="ancho">
-    <a class="volver" href="../">Ver todas las especies</a>
+    <a class="volver" href="../">Volver al recorrido</a>
     <div>
       <h1>Belloto del norte</h1>
       <p class="cientifico">Beilschmiedia miersii</p>
@@ -52,6 +53,13 @@
     <h2>Qué puedes hacer</h2>
     <p>En las quebradas, camina por el sendero y no te lleves frutos ni ramas. Y nunca hagas fuego.</p>
   </section>
+  <section class="pausa"><div class="ancho">
+    <h2>Para observar</h2>
+    <p>Busca el árbol más alto cerca de tu casa. ¿Cuántos pisos tendría si fuera un edificio?</p>
+    <h2>Para pensar</h2>
+    <p>Si la ley protege al árbol, ¿por qué no basta con prohibir cortarlo?</p>
+    <details><summary>Leer una respuesta posible</summary><p>Porque también necesita su quebrada. Sin sombra ni humedad, los árboles viejos pueden seguir en pie, pero cuesta que crezcan nuevos.</p></details>
+  </div></section>
   <section class="seccion ancho fuentes">
     <h2>Fuentes</h2>
     <ul class="lista">
@@ -61,17 +69,21 @@
       <li><a href="https://www.reforestemos.org/content/uploads/belloto-12.pdf">Belloto del norte, Reforestemos</a></li>
     </ul>
   </section>
-  <section class="coleccion"><div class="ancho">
-    <h2>Las otras especies</h2>
-    <ul class="repisa" data-raiz="../" data-actual="belloto"></ul>
+  <section class="camino"><div class="ancho">
+    <h2>Sigue caminando</h2>
+    <ul class="vecinas" data-actual="belloto"></ul>
   </div></section>
 </main>
 <footer class="pie"><div class="ancho">
-  <p>Hecho por Felipe Jiménez, profesor de Biología y Ciencias.</p>
-  <p><a href="https://tetazas.vercel.app">Ver los tazones en Té-tazas</a></p>
+  <ul>
+    <li><a href="../">Recorrido</a></li>
+    <li><a href="../materiales/">Material de estudio</a></li>
+    <li><a href="https://github.com/fjimenez321-stack/biodiversidad-profefelipe">Código del sitio</a></li>
+  </ul>
+  <p>Un proyecto sin fines de lucro de Felipe Jiménez, profesor de Biología y Ciencias.</p>
 </div></footer>
 <script src="../base/especies.js"></script>
-<script src="../base/repisa.js"></script>
+<script src="../base/recorrido.js"></script>
 <script src="../base/pasos.js"></script>
 </body>
 </html>

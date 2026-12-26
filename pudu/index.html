@@ -8,13 +8,14 @@
 <meta property="og:title" content="Pudú: el ciervo que cabe bajo tu mesa">
 <meta property="og:description" content="Encuentra al pudú entre los helechos y descubre uno de los ciervos más pequeños del mundo.">
 <link rel="icon" href="../base/arte/ranita.svg" type="image/svg+xml">
+<link rel="preload" href="../base/fuentes/sansita-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../base/estilo.css">
 <link rel="stylesheet" href="escena.css">
 </head>
 <body>
 <header class="escena" style="--fondo:#4d3423">
   <div class="ancho">
-    <a class="volver" href="../">Ver todas las especies</a>
+    <a class="volver" href="../">Volver al recorrido</a>
     <div>
       <h1>Pudú</h1>
       <p class="cientifico">Pudu puda</p>
@@ -53,6 +54,13 @@
     <h2>Qué puedes hacer</h2>
     <p>No dejes a tu perro suelto cerca del bosque ni lo lleves a áreas silvestres. En caminos del sur, baja la velocidad.</p>
   </section>
+  <section class="pausa"><div class="ancho">
+    <h2>Para observar</h2>
+    <p>Vuelve al primer paso y busca al pudú sin leer nada. ¿Qué parte de él viste primero?</p>
+    <h2>Para pensar</h2>
+    <p>¿Por qué un camino puede dañar a un bosque aunque se corten pocos árboles?</p>
+    <details><summary>Leer una respuesta posible</summary><p>Porque lo parte en dos. Para pasar de un lado a otro, el pudú tiene que salir a lo abierto, donde hay autos y perros.</p></details>
+  </div></section>
   <section class="seccion ancho fuentes">
     <h2>Fuentes</h2>
     <ul class="lista">
@@ -61,17 +69,21 @@
       <li><a href="https://eldesconcierto.cl/medio-ambiente/pudu-peligro-extincion-donde-vive-que-come-y-que-amenaza-uno-los-ciervos-mas-pequenos-del-mundo-n5463396">Datos de rehabilitación de la Universidad de Concepción, en El Desconcierto</a></li>
     </ul>
   </section>
-  <section class="coleccion"><div class="ancho">
-    <h2>Las otras especies</h2>
-    <ul class="repisa" data-raiz="../" data-actual="pudu"></ul>
+  <section class="camino"><div class="ancho">
+    <h2>Sigue caminando</h2>
+    <ul class="vecinas" data-actual="pudu"></ul>
   </div></section>
 </main>
 <footer class="pie"><div class="ancho">
-  <p>Hecho por Felipe Jiménez, profesor de Biología y Ciencias.</p>
-  <p><a href="https://tetazas.vercel.app">Ver los tazones en Té-tazas</a></p>
+  <ul>
+    <li><a href="../">Recorrido</a></li>
+    <li><a href="../materiales/">Material de estudio</a></li>
+    <li><a href="https://github.com/fjimenez321-stack/biodiversidad-profefelipe">Código del sitio</a></li>
+  </ul>
+  <p>Un proyecto sin fines de lucro de Felipe Jiménez, profesor de Biología y Ciencias.</p>
 </div></footer>
 <script src="../base/especies.js"></script>
-<script src="../base/repisa.js"></script>
+<script src="../base/recorrido.js"></script>
 <script src="../base/pasos.js"></script>
 </body>
 </html>

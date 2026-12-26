@@ -8,13 +8,14 @@
 <meta property="og:title" content="Martín pescador: una flecha al agua">
 <meta property="og:description" content="Sigue al martín pescador en su zambullida, paso a paso.">
 <link rel="icon" href="../base/arte/ranita.svg" type="image/svg+xml">
+<link rel="preload" href="../base/fuentes/sansita-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../base/estilo.css">
 <link rel="stylesheet" href="escena.css">
 </head>
 <body>
 <header class="escena" style="--fondo:#124c5c">
   <div class="ancho">
-    <a class="volver" href="../">Ver todas las especies</a>
+    <a class="volver" href="../">Volver al recorrido</a>
     <div>
       <h1>Martín pescador</h1>
       <p class="cientifico">Megaceryle torquata</p>
@@ -52,6 +53,13 @@
     <h2>Qué puedes hacer</h2>
     <p>No dejes basura ni hilo de pescar en la orilla. Si ves hoyos en un barranco junto al río, míralos de lejos: puede ser un nido.</p>
   </section>
+  <section class="pausa"><div class="ancho">
+    <h2>Para observar</h2>
+    <p>En un río, quédate diez minutos en silencio mirando las ramas que cuelgan sobre el agua.</p>
+    <h2>Para pensar</h2>
+    <p>Si come peces, ¿por qué necesita bosque?</p>
+    <details><summary>Leer una respuesta posible</summary><p>Porque caza desde las ramas y anida en los barrancos. Además, los árboles de la orilla dan sombra al río y sujetan la tierra.</p></details>
+  </div></section>
   <section class="seccion ancho fuentes">
     <h2>Fuentes</h2>
     <ul class="lista">
@@ -60,17 +68,21 @@
       <li><a href="https://www.ecoregistros.org/sheet/Megaceryle-torquata&idpais=10">Registros en Chile, EcoRegistros</a></li>
     </ul>
   </section>
-  <section class="coleccion"><div class="ancho">
-    <h2>Las otras especies</h2>
-    <ul class="repisa" data-raiz="../" data-actual="martin-pescador"></ul>
+  <section class="camino"><div class="ancho">
+    <h2>Sigue caminando</h2>
+    <ul class="vecinas" data-actual="martin-pescador"></ul>
   </div></section>
 </main>
 <footer class="pie"><div class="ancho">
-  <p>Hecho por Felipe Jiménez, profesor de Biología y Ciencias.</p>
-  <p><a href="https://tetazas.vercel.app">Ver los tazones en Té-tazas</a></p>
+  <ul>
+    <li><a href="../">Recorrido</a></li>
+    <li><a href="../materiales/">Material de estudio</a></li>
+    <li><a href="https://github.com/fjimenez321-stack/biodiversidad-profefelipe">Código del sitio</a></li>
+  </ul>
+  <p>Un proyecto sin fines de lucro de Felipe Jiménez, profesor de Biología y Ciencias.</p>
 </div></footer>
 <script src="../base/especies.js"></script>
-<script src="../base/repisa.js"></script>
+<script src="../base/recorrido.js"></script>
 <script src="../base/pasos.js"></script>
 </body>
 </html>

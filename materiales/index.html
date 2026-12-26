@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Material de estudio, Biodiversidad de Chile</title>
+<meta name="description" content="Láminas y objetos para estudiar la biodiversidad de Chile. Proyecto sin fines de lucro.">
+<meta property="og:title" content="Material de estudio, Biodiversidad de Chile">
+<meta property="og:description" content="Láminas y objetos para estudiar la biodiversidad de Chile. Proyecto sin fines de lucro.">
+<meta property="og:image" content="https://fjimenez321-stack.github.io/biodiversidad-profefelipe/base/arte/portada.jpg">
+<link rel="icon" href="../base/arte/ranita.svg" type="image/svg+xml">
+<link rel="preload" href="../base/fuentes/sansita-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../base/estilo.css">
+<link rel="stylesheet" href="tienda.css">
+</head>
+<body>
+<header class="tienda-inicio"><div class="ancho">
+  <a class="volver" href="../">Volver al recorrido</a>
+  <h1>Material de estudio</h1>
+  <p>Objetos para llevar el bosque a la mesa o a la sala. Cada uno enlaza a la ficha de su especie.</p>
+  <p>Este proyecto no tiene fines de lucro: lo que pagas cubre materiales, impresión y mantención del sitio. Todas las fichas son gratis.</p>
+</div></header>
+<main class="ancho">
+  <p class="aviso" id="estado" role="status">Cargando el material…</p>
+  <ul class="productos" id="productos"></ul>
+</main>
+<button class="boton ver-pedido" id="verPedido" hidden></button>
+<dialog class="pedido" id="pedido" aria-labelledby="pedidoTitulo">
+  <div class="pedido-alto"><h2 id="pedidoTitulo">Tu pedido</h2><button class="cerrar" id="cerrar">Cerrar</button></div>
+  <div id="pedidoCuerpo"></div>
+</dialog>
+<footer class="pie"><div class="ancho">
+  <ul>
+    <li><a href="../">Recorrido</a></li>
+    <li><a href="../materiales/">Material de estudio</a></li>
+    <li><a href="https://github.com/fjimenez321-stack/biodiversidad-profefelipe">Código del sitio</a></li>
+  </ul>
+  <p>Un proyecto sin fines de lucro de Felipe Jiménez, profesor de Biología y Ciencias.</p>
+</div></footer>
+<script src="tienda.js"></script>
+</body>
+</html>

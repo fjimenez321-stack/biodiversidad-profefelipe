@@ -8,13 +8,14 @@
 <meta property="og:title" content="Ranita de Darwin: el papá que cría en su garganta">
 <meta property="og:description" content="Mira cómo el macho de la ranita de Darwin cría a sus renacuajos dentro del saco vocal.">
 <link rel="icon" href="../base/arte/ranita.svg" type="image/svg+xml">
+<link rel="preload" href="../base/fuentes/sansita-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../base/estilo.css">
 <link rel="stylesheet" href="escena.css">
 </head>
 <body>
 <header class="escena">
   <div class="ancho">
-    <a class="volver" href="../">Ver todas las especies</a>
+    <a class="volver" href="../">Volver al recorrido</a>
     <div>
       <h1>Ranita de Darwin</h1>
       <p class="cientifico">Rhinoderma darwinii</p>
@@ -128,6 +129,13 @@
     <h2>Si la encuentras</h2>
     <p>Mírala sin tocarla y no la muevas de lugar. Limpia y seca tus zapatos antes de pasar de un bosque a otro: el hongo puede viajar en el barro.</p>
   </section>
+  <section class="pausa"><div class="ancho">
+    <h2>Para observar</h2>
+    <p>Vuelve al primer paso y no toques nada. ¿Cuánto tardas en notar que la ranita respira?</p>
+    <h2>Para pensar</h2>
+    <p>¿Qué gana una cría al crecer dentro de su papá, y qué arriesga?</p>
+    <details><summary>Leer una respuesta posible</summary><p>Gana protección, humedad y alimento. Arriesga que todo dependa de un solo adulto: si él enferma, se pierden todas las crías.</p></details>
+  </div></section>
   <section class="seccion ancho fuentes">
     <h2>Fuentes</h2>
     <ul class="lista">
@@ -136,17 +144,21 @@
       <li><a href="https://iucn-amphibians.org/wp-content/uploads/sites/4/2022/10/ECRD_version_web_FINAL.pdf">Estrategia Binacional de Conservación de las Ranitas de Darwin</a></li>
     </ul>
   </section>
-  <section class="coleccion"><div class="ancho">
-    <h2>Las otras especies</h2>
-    <ul class="repisa" data-raiz="../" data-actual="ranita"></ul>
+  <section class="camino"><div class="ancho">
+    <h2>Sigue caminando</h2>
+    <ul class="vecinas" data-actual="ranita"></ul>
   </div></section>
 </main>
 <footer class="pie"><div class="ancho">
-  <p>Hecho por Felipe Jiménez, profesor de Biología y Ciencias.</p>
-  <p><a href="https://tetazas.vercel.app">Ver los tazones en Té-tazas</a></p>
+  <ul>
+    <li><a href="../">Recorrido</a></li>
+    <li><a href="../materiales/">Material de estudio</a></li>
+    <li><a href="https://github.com/fjimenez321-stack/biodiversidad-profefelipe">Código del sitio</a></li>
+  </ul>
+  <p>Un proyecto sin fines de lucro de Felipe Jiménez, profesor de Biología y Ciencias.</p>
 </div></footer>
 <script src="../base/especies.js"></script>
-<script src="../base/repisa.js"></script>
+<script src="../base/recorrido.js"></script>
 <script src="../base/pasos.js"></script>
 <script src="escena.js"></script>
 </body>

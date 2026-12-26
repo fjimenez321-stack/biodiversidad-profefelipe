@@ -1,0 +1,27 @@
+.tienda-inicio{background:var(--cobalto);color:#fff;padding-bottom:2.5rem}
+.tienda-inicio p{margin-top:1rem}
+.aviso{margin:2.5rem 0;max-width:52ch}
+.productos{list-style:none;margin:2.5rem 0 4rem;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:2.2rem 1.5rem}
+.productos:empty{display:none}
+.productos img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:#dfeceb}
+.productos h2{font-size:1.5rem;margin-top:.8rem}
+.productos p{margin-top:.3rem;white-space:pre-line}
+.productos .precio{font-weight:700}
+.productos .boton{margin-top:.8rem}
+.ver-pedido{position:fixed;right:1rem;bottom:max(1rem,env(safe-area-inset-bottom));z-index:2;box-shadow:0 0 0 3px #fff}
+.ver-pedido[hidden]{display:none}
+.pedido{width:min(100vw,34rem);max-width:none;height:100dvh;max-height:none;margin:0 0 0 auto;border:0;padding:1.2rem 1.25rem 2rem;color:inherit;background:var(--esmalte)}
+.pedido::backdrop{background:rgba(20,38,63,.55)}
+.pedido-alto{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1rem}
+.cerrar,.quitar{min-height:48px;border:0;background:none;color:var(--cobalto);font:700 1.1rem "Alegreya Sans",sans-serif;text-decoration:underline;cursor:pointer}
+.linea{display:grid;grid-template-columns:1fr auto;gap:.2rem 1rem;align-items:center;padding:.8rem 0;border-bottom:1px solid #b9c8d2}
+.cantidad{display:flex;align-items:center;gap:.8rem}
+.cantidad button{width:48px;height:48px;border:2px solid #9fb2c4;border-radius:50%;background:#fff;font:700 1.4rem "Alegreya Sans",sans-serif;color:inherit;cursor:pointer}
+.quitar{justify-self:end}
+.total{display:flex;justify-content:space-between;margin:1rem 0;font-size:1.4rem;font-weight:700}
+.pedido form{display:grid;gap:1rem;margin-top:1.5rem}
+.pedido label{display:grid;gap:.3rem;font-weight:700}
+.pedido input,.pedido select,.pedido textarea{width:100%;min-height:48px;padding:.6rem .8rem;border:2px solid #9fb2c4;border-radius:6px;background:#fff;color:inherit;font:400 1.15rem "Alegreya Sans",sans-serif}
+.pedido [hidden],.trampa{display:none}
+.error{color:#a3163b;font-weight:700}
+.nota{font-size:1.05rem}

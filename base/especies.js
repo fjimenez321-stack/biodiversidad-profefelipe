@@ -1,13 +1,18 @@
-// Lista única de especies. La usan la portada y la repisa al final de cada ficha.
-// arte: el dibujo que aparece en el tazón. Puede ser .svg o .png con fondo transparente.
+// Lista única de especies y ecosistemas. La usan la portada y el final de cada ficha.
+// arte: dibujo de la especie, .svg o .png con fondo transparente.
+window.ECOSISTEMAS = [
+  { id: "cordillera", nombre: "Cordillera", texto: "Roca, viento y mucho cielo. Aquí se aprende a esperar." },
+  { id: "esclerofilo", nombre: "Bosque esclerófilo", texto: "Hojas duras para veranos largos y secos. En las quebradas, donde queda agua, el bosque cambia." },
+  { id: "sur", nombre: "Bosques y ríos del sur", texto: "Musgo, sombra y agua que corre. Casi todo aquí se esconde." },
+];
 window.ESPECIES = [
-  { carpeta: "ranita",          nombre: "Ranita de Darwin",  arte: "base/arte/ranita.svg",               lista: true },
-  { carpeta: "pudu",            nombre: "Pudú",              arte: "pudu/sprites/pudu.svg",              lista: true },
-  { carpeta: "condor",          nombre: "Cóndor andino",     arte: "condor/sprites/condor-posado.svg",   lista: true },
-  { carpeta: "belloto",         nombre: "Belloto del norte", arte: "belloto/sprites/belloto.svg",        lista: true },
-  { carpeta: "quillay",         nombre: "Quillay",           arte: "quillay/sprites/quillay.svg",        lista: true },
-  { carpeta: "peumo",           nombre: "Peumo",             arte: "peumo/sprites/peumo.svg",            lista: true },
-  { carpeta: "patagua",         nombre: "Patagua",           arte: "patagua/sprites/patagua.svg",        lista: true },
-  { carpeta: "chequen",         nombre: "Chequén",           arte: "chequen/sprites/chequen.svg",        lista: true },
-  { carpeta: "martin-pescador", nombre: "Martín pescador",   arte: "martin-pescador/sprites/macho.svg",  lista: true },
+  { carpeta: "condor",          nombre: "Cóndor andino",     eco: "cordillera",  arte: "condor/sprites/condor-volando.svg" },
+  { carpeta: "quillay",         nombre: "Quillay",           eco: "esclerofilo", arte: "quillay/sprites/quillay.svg" },
+  { carpeta: "peumo",           nombre: "Peumo",             eco: "esclerofilo", arte: "peumo/sprites/peumo.svg" },
+  { carpeta: "belloto",         nombre: "Belloto del norte", eco: "esclerofilo", arte: "belloto/sprites/belloto.svg" },
+  { carpeta: "patagua",         nombre: "Patagua",           eco: "esclerofilo", arte: "patagua/sprites/patagua.svg" },
+  { carpeta: "chequen",         nombre: "Chequén",           eco: "esclerofilo", arte: "chequen/sprites/chequen.svg" },
+  { carpeta: "pudu",            nombre: "Pudú",              eco: "sur",         arte: "pudu/sprites/pudu.svg" },
+  { carpeta: "ranita",          nombre: "Ranita de Darwin",  eco: "sur",         arte: "base/arte/ranita.svg" },
+  { carpeta: "martin-pescador", nombre: "Martín pescador",   eco: "sur",         arte: "martin-pescador/sprites/macho.svg" },
 ];

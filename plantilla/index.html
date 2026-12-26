@@ -8,6 +8,7 @@
 <meta property="og:title" content="NOMBRE: FRASE CORTA">
 <meta property="og:description" content="DESCRIPCIÓN PARA COMPARTIR">
 <link rel="icon" href="../base/arte/ranita.svg" type="image/svg+xml">
+<link rel="preload" href="../base/fuentes/sansita-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../base/estilo.css">
 <meta name="robots" content="noindex">
 </head>
@@ -15,7 +16,7 @@
 <!-- Copia esta carpeta con el nombre corto de la especie y reemplaza lo que está en MAYÚSCULAS. -->
 <header class="escena">
   <div class="ancho">
-    <a class="volver" href="../">Ver todas las especies</a>
+    <a class="volver" href="../">Volver al recorrido</a>
     <div>
       <h1>NOMBRE COMÚN</h1>
       <p class="cientifico">Nombre científico</p>
@@ -35,18 +36,29 @@
   <section class="seccion ancho"><h2>LO MÁS LLAMATIVO</h2><p>TEXTO</p></section>
   <section class="seccion ancho"><h2>DÓNDE VIVE</h2><p>TEXTO</p></section>
   <section class="seccion ancho"><h2>CÓMO ESTÁ</h2><p>ESTADO DE CONSERVACIÓN Y AMENAZAS</p></section>
+  <section class="pausa"><div class="ancho">
+    <h2>Para observar</h2>
+    <p>UNA INVITACIÓN A MIRAR</p>
+    <h2>Para pensar</h2>
+    <p>UNA PREGUNTA</p>
+    <details><summary>Leer una respuesta posible</summary><p>UNA RESPUESTA POSIBLE</p></details>
+  </div></section>
   <section class="seccion ancho fuentes"><h2>Fuentes</h2><ul class="lista"><li>FUENTE</li></ul></section>
-  <section class="coleccion"><div class="ancho">
-    <h2>Las otras especies</h2>
-    <ul class="repisa" data-raiz="../" data-actual="CARPETA"></ul>
+  <section class="camino"><div class="ancho">
+    <h2>Sigue caminando</h2>
+    <ul class="vecinas" data-actual="CARPETA"></ul>
   </div></section>
 </main>
 <footer class="pie"><div class="ancho">
-  <p>Hecho por Felipe Jiménez, profesor de Biología y Ciencias.</p>
-  <p><a href="https://tetazas.vercel.app">Ver los tazones en Té-tazas</a></p>
+  <ul>
+    <li><a href="../">Recorrido</a></li>
+    <li><a href="../materiales/">Material de estudio</a></li>
+    <li><a href="https://github.com/fjimenez321-stack/biodiversidad-profefelipe">Código del sitio</a></li>
+  </ul>
+  <p>Un proyecto sin fines de lucro de Felipe Jiménez, profesor de Biología y Ciencias.</p>
 </div></footer>
 <script src="../base/especies.js"></script>
-<script src="../base/repisa.js"></script>
+<script src="../base/recorrido.js"></script>
 <script src="../base/pasos.js"></script>
 </body>
 </html>

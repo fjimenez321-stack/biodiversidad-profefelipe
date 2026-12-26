@@ -9,12 +9,13 @@
 <meta property="og:title" content="Patagua: de campana blanca a cápsula roja">
 <meta property="og:description" content="Mira, foto a foto, cómo una flor de patagua se convierte en árbol.">
 <link rel="icon" href="../base/arte/ranita.svg" type="image/svg+xml">
+<link rel="preload" href="../base/fuentes/sansita-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../base/estilo.css">
 </head>
 <body>
 <header class="escena" style="--fondo:#2c4a3a">
   <div class="ancho">
-    <a class="volver" href="../">Ver todas las especies</a>
+    <a class="volver" href="../">Volver al recorrido</a>
     <div>
       <h1>Patagua</h1>
       <p class="cientifico">Crinodendron patagua</p>
@@ -68,6 +69,13 @@
     <h2>Qué puedes hacer</h2>
     <p>No botes basura ni escombros en las quebradas. Si quieres sembrarla, junta los frutos apenas empiecen a abrirse, siempre con permiso del dueño del lugar y nunca en un parque.</p>
   </section>
+  <section class="pausa"><div class="ancho">
+    <h2>Para observar</h2>
+    <p>Compara los pasos 2 y 3. Es la misma flor con tres días de diferencia. ¿Qué cambió y qué quedó igual?</p>
+    <h2>Para pensar</h2>
+    <p>La flor mira al suelo. ¿A quién le puede convenir?</p>
+    <details><summary>Leer una respuesta posible</summary><p>Es una hipótesis que puedes investigar: una flor que cuelga protege su polen de la lluvia y favorece a quien sabe colgarse, como el abejorro de la foto.</p></details>
+  </div></section>
   <section class="seccion ancho fuentes">
     <h2>Fuentes</h2>
     <ul class="lista">
@@ -76,17 +84,21 @@
       <li><a href="https://www.curriculumnacional.cl/estudiante/621/articles-254339_recurso_pdf.pdf">Patagua, Currículum Nacional</a></li>
     </ul>
   </section>
-  <section class="coleccion"><div class="ancho">
-    <h2>Las otras especies</h2>
-    <ul class="repisa" data-raiz="../" data-actual="patagua"></ul>
+  <section class="camino"><div class="ancho">
+    <h2>Sigue caminando</h2>
+    <ul class="vecinas" data-actual="patagua"></ul>
   </div></section>
 </main>
 <footer class="pie"><div class="ancho">
-  <p>Hecho por Felipe Jiménez, profesor de Biología y Ciencias.</p>
-  <p><a href="https://tetazas.vercel.app">Ver los tazones en Té-tazas</a></p>
+  <ul>
+    <li><a href="../">Recorrido</a></li>
+    <li><a href="../materiales/">Material de estudio</a></li>
+    <li><a href="https://github.com/fjimenez321-stack/biodiversidad-profefelipe">Código del sitio</a></li>
+  </ul>
+  <p>Un proyecto sin fines de lucro de Felipe Jiménez, profesor de Biología y Ciencias.</p>
 </div></footer>
 <script src="../base/especies.js"></script>
-<script src="../base/repisa.js"></script>
+<script src="../base/recorrido.js"></script>
 <script src="../base/pasos.js"></script>
 </body>
 </html>

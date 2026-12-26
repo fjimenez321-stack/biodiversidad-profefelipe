@@ -8,13 +8,14 @@
 <meta property="og:title" content="Cóndor andino: tres metros de alas">
 <meta property="og:description" content="Mira cómo el cóndor sube con el aire caliente y casi no aletea.">
 <link rel="icon" href="../base/arte/ranita.svg" type="image/svg+xml">
+<link rel="preload" href="../base/fuentes/sansita-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../base/estilo.css">
 <link rel="stylesheet" href="escena.css">
 </head>
 <body>
 <header class="escena" style="--fondo:#1f4a78">
   <div class="ancho">
-    <a class="volver" href="../">Ver todas las especies</a>
+    <a class="volver" href="../">Volver al recorrido</a>
     <div>
       <h1>Cóndor andino</h1>
       <p class="cientifico">Vultur gryphus</p>
@@ -53,6 +54,13 @@
     <h2>Qué puedes hacer</h2>
     <p>No uses ni aceptes cebos envenenados. Si ves un cóndor herido, no lo tomes: avisa al SAG.</p>
   </section>
+  <section class="pausa"><div class="ancho">
+    <h2>Para observar</h2>
+    <p>Si ves uno en la cordillera, cuenta cuántos segundos pasa sin aletear.</p>
+    <h2>Para pensar</h2>
+    <p>¿Qué podría pasar en la cordillera si no hubiera quien coma animales muertos?</p>
+    <details><summary>Leer una respuesta posible</summary><p>Los restos durarían más tiempo a la intemperie, y otros animales ocuparían ese lugar, quizás perros asilvestrados.</p></details>
+  </div></section>
   <section class="seccion ancho fuentes">
     <h2>Fuentes</h2>
     <ul class="lista">
@@ -62,17 +70,21 @@
       <li><a href="https://www.argentina.gob.ar/node/255754">Cóndor andino, Gobierno de Argentina</a></li>
     </ul>
   </section>
-  <section class="coleccion"><div class="ancho">
-    <h2>Las otras especies</h2>
-    <ul class="repisa" data-raiz="../" data-actual="condor"></ul>
+  <section class="camino"><div class="ancho">
+    <h2>Sigue caminando</h2>
+    <ul class="vecinas" data-actual="condor"></ul>
   </div></section>
 </main>
 <footer class="pie"><div class="ancho">
-  <p>Hecho por Felipe Jiménez, profesor de Biología y Ciencias.</p>
-  <p><a href="https://tetazas.vercel.app">Ver los tazones en Té-tazas</a></p>
+  <ul>
+    <li><a href="../">Recorrido</a></li>
+    <li><a href="../materiales/">Material de estudio</a></li>
+    <li><a href="https://github.com/fjimenez321-stack/biodiversidad-profefelipe">Código del sitio</a></li>
+  </ul>
+  <p>Un proyecto sin fines de lucro de Felipe Jiménez, profesor de Biología y Ciencias.</p>
 </div></footer>
 <script src="../base/especies.js"></script>
-<script src="../base/repisa.js"></script>
+<script src="../base/recorrido.js"></script>
 <script src="../base/pasos.js"></script>
 </body>
 </html>
