@@ -19,9 +19,11 @@ Es HTML, CSS y JavaScript sin instalación ni compilación.
 
 ## Reemplazar un dibujo
 
-1. Exporta tu dibujo en PNG o SVG con **fondo transparente**, recortado al borde y mirando a la **derecha**. En PNG basta con 800 px en el lado mayor.
-2. Súbelo a la carpeta `sprites/` de la especie.
-3. Si es SVG con el mismo nombre, queda listo. Si es PNG, cambia `.svg` por `.png` en el `index.html` de la especie y en `base/especies.js`.
+1. Exporta tu dibujo en PNG o WebP con **fondo transparente**, recortado al borde y mirando a la **derecha**. Basta con 560 px en el lado mayor.
+2. Súbelo a la carpeta `sprites/` de la especie. La ranita está en `base/arte/`.
+3. Si es WebP con el mismo nombre, queda listo. Si es PNG, cambia `.webp` por `.png` en el `index.html` de la especie y en `base/especies.js`.
+
+Los dibujos actuales se hicieron en `taller/`: SVG sencillos que un programa en Python «esculpe» con luz, sombra y textura. El sitio no usa esa carpeta para funcionar.
 
 | Especie | Sprites |
 | --- | --- |

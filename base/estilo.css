@@ -19,7 +19,7 @@ a{color:var(--bosque)}
 .boton:disabled{opacity:.45;cursor:default}
 
 /* Portada: un recorrido desde la cordillera hasta los ríos del sur */
-.paisaje{position:relative;background:var(--suelo);color:var(--letra,var(--tinta));padding:.5rem 0 4.5rem}
+.paisaje{position:relative;background:linear-gradient(var(--suelo),color-mix(in oklab,var(--suelo),#fff 16%) 45%,color-mix(in oklab,var(--suelo),#0e2b1e 10%));color:var(--letra,var(--tinta));padding:.5rem 0 4.5rem}
 .loma{position:absolute;left:0;bottom:calc(100% - 1px);width:100%;height:clamp(46px,9vw,100px);fill:var(--suelo)}
 .cordillera{--suelo:#a9c7b2;padding-top:1rem}
 .esclerofilo{--suelo:#d5dd97;padding-top:1rem}
@@ -29,7 +29,8 @@ a{color:var(--bosque)}
 .paisaje p{margin-top:.5rem;max-width:44ch}
 .habitantes,.vecinas{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(42%,180px),1fr));gap:1.8rem 1rem}
 .habitantes a,.vecinas a{display:flex;flex-direction:column;align-items:center;color:inherit;text-align:center;font-weight:700;text-underline-offset:4px}
-.habitantes img,.vecinas img{display:block;width:100%;height:150px;object-fit:contain;object-position:50% 100%;margin-bottom:.7rem;transition:transform .25s}
+.habitantes img,.vecinas img{display:block;width:100%;height:150px;object-fit:contain;object-position:50% 100%;margin-bottom:.7rem;transition:transform .25s;background:radial-gradient(44% 9px at 53% calc(100% - 6px),rgba(8,28,18,.42),transparent)}
+:is(.habitantes,.vecinas) :is([href$="condor/"],[href$="copihue/"],[href$="patagua/"],[href$="espino/"]) img{background:none}
 .habitantes a:hover img,.vecinas a:hover img{transform:translateY(-5px)}
 .habitantes li:has(a[href$="condor/"]){grid-column:1/-1;max-width:420px}
 .habitantes a[href$="condor/"] img{height:auto;animation:planeo 14s ease-in-out infinite alternate}
@@ -81,7 +82,7 @@ a{color:var(--bosque)}
 
 /* Láminas: fichas con un dibujo fijo */
 .lamina .resumen{font-size:1.35rem;margin-top:1rem;max-width:30ch}
-.cuadro{margin:1.4rem -1.25rem 0;padding:1.5rem;height:320px;display:grid;grid-template-rows:minmax(0,1fr);place-items:end center;background:linear-gradient(var(--cielo) 78%,var(--suelo) 78%)}
+.cuadro{margin:1.4rem -1.25rem 0;padding:1.5rem;height:320px;display:grid;grid-template-rows:minmax(0,1fr);place-items:end center;background:radial-gradient(34% 12px at 53% calc(100% - 1.7rem),rgba(8,28,18,.45),transparent),linear-gradient(transparent 77.8%,color-mix(in oklab,var(--suelo),#fff 14%) 78%,var(--suelo) 84%,color-mix(in oklab,var(--suelo),#000 22%)),radial-gradient(circle at 22% 12%,color-mix(in oklab,var(--cielo),#fff 55%),var(--cielo) 62%)}
 .cuadro img{height:100%;max-width:100%;object-fit:contain;object-position:50% 100%}
 @media(min-width:860px){.lamina .cuadro{margin:0;height:420px}}
 
@@ -211,7 +212,7 @@ a{color:var(--bosque)}
 .gratis li{margin-bottom:.4rem}
 [hidden]{display:none!important}
 
-.parque h3{font-size:1.3rem;margin:1.2rem 0 .5rem}
+.parque h2,.parque h3{font-size:1.3rem;margin:1.2rem 0 .5rem}
 .visita{margin:0;overflow-wrap:anywhere}
 .visita dt{font-weight:700;margin-top:.7rem}
 .visita dd{margin:.15rem 0 0}
@@ -225,7 +226,9 @@ a{color:var(--bosque)}
 .metales .gratis .nota{margin-top:1rem}
 .metales .seccion>h3{font-size:1.4rem;margin:2.2rem 0 .5rem}
 .grupos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:2rem 2.4rem;margin-top:1.6rem}
-.grupos svg{display:block;width:92px;height:84px;margin-bottom:.6rem}
+.grupos img{height:auto!important}
+.corte{border-radius:6px}
+.grupos svg,.grupos img{display:block;width:92px;height:84px;margin-bottom:.6rem}
 .grupos h3{font-size:1.4rem;margin-bottom:.4rem}
 .rio{--suelo:#14455a;--letra:#fff;margin-top:3.5rem;padding:3rem 0}
 .rio p{margin-top:.8rem}

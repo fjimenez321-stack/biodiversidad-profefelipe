@@ -31,7 +31,8 @@ Botones y tarjetas tienen forma de hoja: dos esquinas curvas y dos rectas.
 
 ## Dibujos
 
-- Formas planas, sin contorno negro y sin degradados. Dos o tres tonos por parte.
+- Figuras con volumen, como talladas en madera: luz desde arriba a la izquierda, sombra suave y textura de pelo, pluma u hoja. Sin contorno negro.
+- La silueta sigue siendo simple y el detalle no tapa lo que identifica a la especie.
 - Fondo transparente, recortado al borde. Los animales miran a la derecha.
 - Deben reconocerse a 76 px, que es su tamaño en la wiki.
 - Lo que permite identificar a la especie se dibuja siempre: los nervios amarillos del litre, la ceja de la loica, la punta de la nariz de la ranita.
