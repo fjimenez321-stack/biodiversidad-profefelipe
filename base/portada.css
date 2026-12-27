@@ -32,7 +32,7 @@
 .c2{height:calc(var(--u)*.44);background-image:url(arte/bosque-2.webp)}
 .c3{height:calc(var(--u)*.345);background-image:url(arte/bosque-3.webp)}
 .c4{height:calc(var(--u)*.225);background-image:url(arte/bosque-4.webp)}
-.vuelo{position:absolute;z-index:-1;pointer-events:none;width:clamp(104px,17vw,230px);right:4%;top:11.6rem;--v:.18;animation:planear 26s ease-in-out infinite alternate}
+.vuelo{position:absolute;z-index:-1;pointer-events:none;width:clamp(104px,17vw,230px);right:4%;top:calc(7.7rem + 15vw);--v:.18;animation:planear 26s ease-in-out infinite alternate}
 @keyframes planear{0%{transform:translate(calc(18%*var(--v)),0) rotate(4deg)}50%{transform:translate(calc(-70%*var(--v)),-24%) rotate(-5deg)}100%{transform:translate(calc(-140%*var(--v)),6%) rotate(3deg)}}
 .fronda{width:clamp(150px,21vw,300px);height:auto;transform-origin:50% 100%;animation:mecer 7s ease-in-out infinite alternate;filter:brightness(.8)}
 @keyframes mecer{from{rotate:-2.5deg}to{rotate:3deg}}
@@ -79,9 +79,12 @@
   .portada .habitantes{flex-wrap:wrap;overflow:visible;margin-inline:0;padding-inline:0;gap:2rem 1.6rem}
   .portada .habitantes img{height:200px}
 }
+@media(min-width:1000px) and (max-width:1199px){.saludo h1{font-size:10vw}}
+@media(min-width:1600px){.portada .vuelo{--v:1}}
 @media(max-width:359px){.vuelo{top:9.2rem;width:84px}}
 @media(min-width:1000px){
-  .vuelo{top:24%;--v:1}
+  .vuelo{top:26%;right:7%;width:clamp(150px,15vw,230px);--v:.35}
+
   .menu{display:none}
   .menu-ancho{display:flex;gap:.2rem}
   .menu-ancho a{display:block;padding:.7rem .75rem;color:var(--noche);font-weight:700;text-decoration:none;border-radius:var(--hoja)}
