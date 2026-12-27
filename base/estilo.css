@@ -2,7 +2,8 @@
 @font-face{font-family:"Alegreya Sans";src:url(fuentes/alegreya-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Alegreya Sans";src:url(fuentes/alegreya-sans-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
 :root{
-  --esmalte:#f4f8f8; --cobalto:#1d3c8b; --laguna:#b9dfdd; --musgo:#1f5a3d; --copihue:#b81f48; --tinta:#14263f;
+  --esmalte:#f4f8ec; --bosque:#17593a; --noche:#0e2b1e; --brote:#bfdc74; --laguna:#cfe4bf; --musgo:#1f5a3d; --copihue:#b81f48; --tinta:#12291f;
+  --hoja:4px 1.5rem 4px 1.5rem;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -11,22 +12,19 @@ h1,h2,h3{font-family:Sansita,sans-serif;font-weight:800;line-height:1.05;margin:
 h1{font-size:clamp(2.7rem,11vw,5rem)}
 h2{font-size:clamp(1.8rem,6vw,2.6rem)}
 p{margin:0;max-width:62ch}
-a{color:var(--cobalto)}
+a{color:var(--bosque)}
 :focus-visible{outline:3px solid #f2b632;outline-offset:3px}
 .ancho{width:min(100% - 2.5rem,64rem);margin-inline:auto}
-.boton{display:inline-block;min-height:48px;padding:.6rem 1.4rem;border:0;border-radius:99px;background:var(--cobalto);color:#fff;font:700 1.15rem/1.5 "Alegreya Sans",sans-serif;text-decoration:none;cursor:pointer}
+.boton{display:inline-block;min-height:48px;padding:.6rem 1.4rem;border:0;border-radius:var(--hoja);background:var(--bosque);color:#fff;font:700 1.15rem/1.5 "Alegreya Sans",sans-serif;text-decoration:none;cursor:pointer}
 .boton:disabled{opacity:.45;cursor:default}
 
 /* Portada: un recorrido desde la cordillera hasta los ríos del sur */
-.inicio{background:#a9d3ec;padding:3.5rem 0 1rem}
-.inicio p{margin-top:1rem;font-size:1.35rem;max-width:34ch}
 .paisaje{position:relative;background:var(--suelo);color:var(--letra,var(--tinta));padding:.5rem 0 4.5rem}
 .loma{position:absolute;left:0;bottom:calc(100% - 1px);width:100%;height:clamp(46px,9vw,100px);fill:var(--suelo)}
-.cordillera{--suelo:#8fb0c9;padding-top:1rem}
-.inicio{padding-bottom:clamp(60px,12vw,130px)}
-.esclerofilo{--suelo:#e2cd7f;padding-top:1rem}
-.matorral{--suelo:#c98f55;padding-top:1rem}
-.sur{--suelo:#1f4f3c;--letra:#fff;padding-top:1rem}
+.cordillera{--suelo:#a9c7b2;padding-top:1rem}
+.esclerofilo{--suelo:#d5dd97;padding-top:1rem}
+.matorral{--suelo:#dcb765;padding-top:1rem}
+.sur{--suelo:#174a34;--letra:#fff;padding-top:1rem}
 .cordillera,.esclerofilo,.matorral{padding-bottom:clamp(80px,14vw,150px)}
 .paisaje p{margin-top:.5rem;max-width:44ch}
 .habitantes,.vecinas{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(42%,180px),1fr));gap:1.8rem 1rem}
@@ -39,9 +37,7 @@ a{color:var(--cobalto)}
 .vecinas img{height:110px}
 @media(min-width:760px){.habitantes img{height:200px}}
 
-.marca{display:block;margin-bottom:1rem}
-.puertas{display:flex;flex-wrap:wrap;gap:.8rem;max-width:none!important}
-.boton.claro{background:#fff;color:var(--cobalto)}
+.boton.claro{background:#fff;color:var(--bosque)}
 .paisaje.plano{padding:3rem 0}
 .paisaje.plano p{max-width:62ch;margin-top:.8rem}
 
@@ -57,18 +53,18 @@ a{color:var(--cobalto)}
 .casilla input{width:24px;height:24px;margin:0;accent-color:#f2b632}
 .cuenta{margin:1.8rem 0 .4rem;font-weight:700}
 .indice{list-style:none;margin:0 0 3rem;padding:0}
-.indice li{border-bottom:1px solid #c4d2d8}
+.indice li{border-bottom:1px solid #c5d5b9}
 .indice a{display:grid;grid-template-columns:76px 1fr;gap:1rem;align-items:center;padding:.9rem 0;color:inherit;text-decoration:none}
 .indice img{width:76px;height:76px;object-fit:contain}
-.indice strong{font:800 1.35rem/1.15 Sansita,sans-serif;margin-right:.3rem;color:var(--cobalto)}
+.indice strong{font:800 1.35rem/1.15 Sansita,sans-serif;margin-right:.3rem;color:var(--bosque)}
 .indice a:hover strong{text-decoration:underline}
 .linea{display:block;line-height:1.35}
-.datos-fila{font-size:1.02rem;color:#455670}
+.datos-fila{font-size:1.02rem;color:#48604f}
 .nota{font-size:1.05rem}
 .mapa,.atlas{display:grid;grid-template-columns:minmax(120px,158px) 1fr;gap:1.4rem;margin-top:1.6rem;align-items:start}
 .mapa p+p{margin-top:.9rem}
 .mapa svg,.atlas svg{display:block;width:100%;height:auto}
-.mapa path,.atlas path{fill:#c5d3d9;stroke:var(--esmalte);stroke-width:.8}
+.mapa path,.atlas path{fill:#c9d9bf;stroke:var(--esmalte);stroke-width:.8}
 .mapa .si,.atlas .si{fill:var(--musgo)}
 .atlas path{cursor:pointer}
 .puntos circle{fill:#f2b632;stroke:#14263f;stroke-width:.7}
@@ -78,7 +74,7 @@ a{color:var(--cobalto)}
 .atlas .nota{margin-bottom:1rem}
 @media(max-width:700px){.atlas .indice .linea{display:none}.atlas .indice em{display:block}.atlas .indice a{grid-template-columns:52px 1fr;gap:.7rem;padding:.6rem 0}.atlas .indice img{width:52px;height:52px}}
 .datos dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:.9rem 2rem}
-.datos dt{font-size:1.02rem;color:#455670}
+.datos dt{font-size:1.02rem;color:#48604f}
 .datos dd{margin:0;font-weight:700}
 .commons .fotos img{aspect-ratio:3/4;object-fit:cover}
 .commons figcaption{font-size:1rem;overflow-wrap:anywhere}
@@ -102,11 +98,11 @@ a{color:var(--cobalto)}
 .fotos figcaption{padding-top:.5rem;line-height:1.35}
 
 /* Observar y pensar */
-.pausa{margin-top:3.5rem;background:#dfeceb;padding:2.5rem 0}
+.pausa{margin-top:3.5rem;background:#e1eed3;padding:2.5rem 0}
 .pausa h2{margin-bottom:.6rem}
 .pausa h2:not(:first-child){margin-top:2rem}
 .pausa details{margin-top:.8rem;max-width:62ch}
-.pausa summary{cursor:pointer;font-weight:700;color:var(--cobalto);padding:.6rem 0}
+.pausa summary{cursor:pointer;font-weight:700;color:var(--bosque);padding:.6rem 0}
 .contemplar{justify-self:start;margin-top:1rem;min-height:48px;padding:0;border:0;background:none;color:#fff;font:700 1.15rem "Alegreya Sans",sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 .sala{width:100vw;height:100dvh;max-width:none;max-height:none;border:0;padding:0;margin:0;background:#0b1a16}
 .sala[open]{display:grid;place-items:center}
@@ -116,7 +112,7 @@ a{color:var(--cobalto)}
 
 /* Ficha */
 .volver{display:inline-block;padding:.8rem 0;color:#fff;font-weight:700}
-.escena{background:var(--fondo,var(--musgo));color:#fff;padding-bottom:2.5rem;border-bottom:12px solid var(--cobalto)}
+.escena{background:var(--fondo,var(--musgo));color:#fff;padding-bottom:2.5rem;border-bottom:12px solid var(--brote)}
 .escena .cientifico{font-style:italic;font-size:1.25rem;margin-top:.3rem}
 .escena>.ancho>svg,.fotos-paso{display:block;width:calc(100% + 2.5rem);margin:1rem -1.25rem;height:auto}
 .relato{list-style:none;margin:0;padding:0}
@@ -137,9 +133,9 @@ a{color:var(--cobalto)}
 .seccion h2{margin-bottom:.8rem}
 .seccion p+p{margin-top:.8rem}
 .tonos{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;border:0;padding:0}
-.tonos button{min-height:48px;padding:.4rem 1.1rem .4rem .5rem;display:flex;align-items:center;gap:.6rem;border:2px solid #9fb2c4;border-radius:99px;background:#fff;color:inherit;font:700 1.1rem "Alegreya Sans",sans-serif;cursor:pointer}
+.tonos button{min-height:48px;padding:.4rem 1.1rem .4rem .5rem;display:flex;align-items:center;gap:.6rem;border:2px solid #9ab594;border-radius:99px;background:#fff;color:inherit;font:700 1.1rem "Alegreya Sans",sans-serif;cursor:pointer}
 .tonos button::before{content:"";width:30px;height:30px;border-radius:50%;background:var(--tono)}
-.tonos button[aria-pressed=true]{border-color:var(--cobalto);box-shadow:inset 0 0 0 1px var(--cobalto)}
+.tonos button[aria-pressed=true]{border-color:var(--bosque);box-shadow:inset 0 0 0 1px var(--bosque)}
 .muestra{display:block;width:100%;max-width:420px;height:auto;margin-top:.5rem}
 .franja{display:block;width:100%;max-width:560px;height:auto;margin-top:1.2rem}
 .pareja{display:flex;gap:1.5rem;margin-top:1.2rem}
@@ -150,7 +146,7 @@ a{color:var(--cobalto)}
 .camino{margin-top:3.5rem;background:var(--laguna);padding:2.5rem 0 3rem}
 .pie ul{list-style:none;padding:0;margin:0 0 1rem;display:flex;flex-wrap:wrap;gap:.4rem 1.6rem}
 .pie li a{display:inline-block;padding:.5rem 0;font-weight:700}
-.pie{background:var(--cobalto);color:#fff;padding:2rem 0 2.5rem}
+.pie{background:var(--noche);color:#fff;padding:2rem 0 2.5rem}
 .pie a{color:#fff}
 .pie p+p{margin-top:.6rem}
 .fuentes{font-size:1.05rem}
@@ -162,7 +158,7 @@ a{color:var(--cobalto)}
 .fuentes h3{margin-top:1.6rem}
 .meses{display:grid;grid-template-columns:repeat(12,1fr);max-width:460px}
 .meses button{display:block;padding:0 1px;border:0;background:none;color:inherit;font:400 1rem/1 "Alegreya Sans",sans-serif;cursor:pointer}
-.meses span{display:flex;align-items:flex-end;height:130px;border-bottom:1px solid #9fb2c4}
+.meses span{display:flex;align-items:flex-end;height:130px;border-bottom:1px solid #9ab594}
 .meses i{display:block;width:100%;max-width:24px;margin:auto auto 0;border-radius:4px 4px 0 0;background:var(--barra)}
 .meses small{display:block;padding:.45rem 0;font-size:1rem}
 .meses button:hover small,.meses button:focus small{font-weight:700;text-decoration:underline}
@@ -178,15 +174,15 @@ a{color:var(--cobalto)}
 .porvenir .vista{margin:0}
 
 /* Parques nacionales */
-.parque{border-bottom:1px solid #c4d2d8;scroll-margin-top:1rem}
+.parque{border-bottom:1px solid #c5d5b9;scroll-margin-top:1rem}
 .parque summary{cursor:pointer;padding:.9rem 0;list-style:none}
 .parque summary::-webkit-details-marker{display:none}
-.parque summary strong{font:800 1.35rem/1.15 Sansita,sans-serif;color:var(--cobalto);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.parque summary strong{font:800 1.35rem/1.15 Sansita,sans-serif;color:var(--bosque);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 .parque[open]{padding-bottom:1.3rem}
 .parque>p{margin-bottom:.7rem}
 .parque .fotos{margin:.8rem 0;padding:0 0 .6rem;scroll-padding:0}
 .parque .fotos li{flex-basis:min(52vw,190px)}
-.parque .fotos img{aspect-ratio:1;object-fit:cover;background:#c5d3d9}
+.parque .fotos img{aspect-ratio:1;object-fit:cover;background:#c9d9bf}
 .parque figcaption{font-size:1rem;overflow-wrap:anywhere}
 .atlas.parques path{cursor:default}
 .parque-puntos circle{fill:#f2b632;fill-opacity:.85;stroke:var(--tinta);stroke-width:.8;cursor:pointer}
@@ -240,5 +236,5 @@ a{color:var(--cobalto)}
 .cadena li{margin-bottom:.9rem;padding-left:.2rem}
 .cadena li::marker{font-weight:700}
 #cuenca figure{margin:0 0 .7rem}
-#cuenca img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:6px;background:#c5d3d9}
+#cuenca img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:6px;background:#c9d9bf}
 #cuenca figcaption{font-size:1rem;margin-top:.3rem}

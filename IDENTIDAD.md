@@ -10,15 +10,19 @@ El sitio es un lugar para estudiar y contemplar. La naturaleza es la protagonist
 
 | Nombre | Código | Uso |
 | --- | --- | --- |
-| Esmalte | `#f4f8f8` | Fondo de lectura |
-| Tinta | `#14263f` | Texto |
-| Cobalto | `#1d3c8b` | Botones, enlaces y pie |
+| Esmalte | `#f4f8ec` | Fondo de lectura |
+| Tinta | `#12291f` | Texto |
+| Bosque | `#17593a` | Botones y enlaces |
+| Noche | `#0e2b1e` | Pie y primer plano de la portada |
 | Musgo | `#1f5a3d` | Wiki y mapa |
+| Brote | `#bfdc74` | Acentos |
 | Sol | `#f2b632` | Puntos del mapa y foco |
-| Cordillera | `#8fb0c9` | Ecosistema |
-| Esclerófilo | `#e2cd7f` | Ecosistema |
-| Matorral | `#c98f55` | Ecosistema |
-| Sur | `#1f4f3c` | Ecosistema, con letra blanca |
+| Cordillera | `#a9c7b2` | Ecosistema |
+| Esclerófilo | `#d5dd97` | Ecosistema |
+| Matorral | `#dcb765` | Ecosistema |
+| Sur | `#174a34` | Ecosistema, con letra blanca |
+
+Botones y tarjetas tienen forma de hoja: dos esquinas curvas y dos rectas.
 
 ## Letras
 

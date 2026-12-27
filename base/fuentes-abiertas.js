@@ -47,7 +47,7 @@
     const serie = async (extra) => { const m = (await pedir(u + extra)).results.month_of_year; return MESES.map((_, i) => m[i + 1] || 0); };
     const partes = planta
       ? [["Con flores", await serie("&term_id=12&term_value_id=13"), "var(--copihue)"], ["Con frutos o semillas", await serie("&term_id=12&term_value_id=14"), "var(--musgo)"]]
-      : [["Registros por mes", await serie(""), "var(--cobalto)"]];
+      : [["Registros por mes", await serie(""), "var(--bosque)"]];
     const buenas = partes.filter(([, v]) => v.reduce((a, b) => a + b) >= 20); // con menos, el gráfico engaña
     if (!buenas.length) return;
     meses.append(nodo("div", { className: "graficos" }, ...buenas.map((p) => barras(...p))), nodo("p", { className: "nota", textContent: planta
